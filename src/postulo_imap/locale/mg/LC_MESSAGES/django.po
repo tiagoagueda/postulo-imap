@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-imap\n"
-"PO-Revision-Date: 2026-10-22 21:51+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-23 08:14+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Malagasy <https://translate.tiagoagueda.com/projects/postulo/plugin-imap/mg/>\n"
 "Language: mg\n"
 "MIME-Version: 1.0\n"
@@ -15,247 +15,276 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d could not be matched to an application; attach it by hand."
 msgid_plural "%(count)d could not be matched to an application; attach them by hand."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d no tsy hita ny fangatahana asa mifanaraka aminy; ampifandraiso amin'ny tanana."
+msgstr[1] "%(count)d no tsy hita ny fangatahana asa mifanaraka aminy; ampifandraiso amin'ny tanana."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d message could not be read and was skipped."
 msgid_plural "%(count)d messages could not be read and were skipped."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Hafatra %(count)d no tsy voavaky ka nodinganina."
+msgstr[1] "Hafatra %(count)d no tsy voavaky ka nodinganina."
 
 #: src/postulo_imap/sync.py
 msgid "A message with no subject"
-msgstr ""
+msgstr "Hafatra tsy misy lohateny"
 
 #: src/postulo_imap/classifying.py
 msgid "a rejection"
-msgstr ""
+msgstr "fandavana"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "a reply to a message already matched"
-msgstr ""
+msgstr "valin'ny hafatra efa nampifandraisina"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "an acknowledgement"
-msgstr ""
+msgstr "fanamarinana fa voaray"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "An app password wherever the server offers one; Gmail requires it with two-factor authentication on. Stored encrypted."
-msgstr ""
+msgstr "Tenimiafina ho an'ny rindranasa isaky ny manolotra izany ny mpizara; takian'ny Gmail izany raha mandeha ny fanamarinana roa sosona. Voatahiry amin'ny endrika miafina."
 
 #: src/postulo_imap/classifying.py
 msgid "an assessment"
-msgstr ""
+msgstr "fanombanana"
 
 #: src/postulo_imap/classifying.py
 msgid "an invitation"
-msgstr ""
+msgstr "fanasana"
 
 #: src/postulo_imap/classifying.py
 msgid "an offer"
-msgstr ""
+msgstr "tolotr'asa"
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "Could not reach the server. Check the address, the port and the security."
-msgstr ""
+msgstr "Tsy tratra ny mpizara. Hamarino ny adiresy, ny port ary ny fiarovana."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Flag it with %(keyword)s"
-msgstr ""
+msgstr "Hanisy marika %(keyword)s azy"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Flagging is invisible in most clients and keeps each pass short. Leaving the mailbox untouched means a pass reads only the messages that arrived since the last one; nothing is suggested twice either way."
-msgstr ""
+msgstr "Tsy hita amin'ny ankamaroan'ny rindranasa mailaka ny marika, ary mitazona ho fohy ny fizahana tsirairay izany. Raha avela tsy kitihina ny boaty mailaka, ny hafatra tonga hatramin'ny fizahana farany ihany no vakian'ny fizahana iray; na ahoana na ahoana, tsy misy atolotra indroa."
 
 #: src/postulo_imap/sync.py
 msgid "Folder to read"
-msgstr ""
+msgstr "Lahatahiry hovakiana"
 
 #: src/postulo_imap/sync.py
 msgid "For example imap.example.org."
-msgstr ""
+msgstr "Ohatra: imap.example.org."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "From"
-msgstr ""
+msgstr "Mpandefa"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Give a number of days between 1 and %(max)d."
-msgstr ""
+msgstr "Omeo isan'andro eo anelanelan'ny 1 sy %(max)d."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Give a port between 1 and 65535, or leave it empty."
-msgstr ""
+msgstr "Omeo port eo anelanelan'ny 1 sy 65535, na avelao ho foana."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "How many days of mail a pass considers."
-msgstr ""
+msgstr "Firy andro amin'ny mailaka no jeren'ny fizahana iray."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Leave the mailbox untouched"
-msgstr ""
+msgstr "Hamela ny boaty mailaka tsy ho kitihina"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Left empty: 993 with TLS, 143 with STARTTLS."
-msgstr ""
+msgstr "Raha avela ho foana: 993 miaraka amin'ny TLS, 143 miaraka amin'ny STARTTLS."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Look back"
-msgstr ""
+msgstr "Fotoana hijerena ny lasa"
 
 #: src/postulo_imap/sync.py
 msgid "Mailbox (IMAP)"
-msgstr ""
+msgstr "Boaty mailaka (IMAP)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Matched by"
-msgstr ""
+msgstr "Hita tamin'ny alalan'ny"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Move it to a subfolder"
-msgstr ""
+msgstr "Hamindra azy any amin'ny lahatahiry ambany"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name a subfolder other than the folder being read."
-msgstr ""
+msgstr "Omeo anarana lahatahiry ambany hafa noho ilay lahatahiry vakiana."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name the folder to read. Postulo never reads the inbox."
-msgstr ""
+msgstr "Omeo anarana ny lahatahiry hovakiana. Tsy mamaky ny boaty fandraisana mihitsy i Postulo."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name the subfolder to move messages to."
-msgstr ""
+msgstr "Omeo anarana ny lahatahiry ambany hamindrana ny hafatra."
 
 #: src/postulo_imap/sync.py
 msgid "nothing yet"
-msgstr ""
+msgstr "mbola tsy misy"
 
 #: src/postulo_imap/sync.py
 msgid "Once read"
-msgstr ""
+msgstr "Rehefa voavaky"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "One folder, never the inbox. Make a rule on your mail server that files recruiter mail here; Postulo reads nothing else. Every message it reads is flagged or moved afterwards, whether or not it was recognised."
-msgstr ""
+msgstr "Lahatahiry iray, fa tsy ny boaty fandraisana mihitsy. Manaova fitsipika ao amin'ny mpizara mailakao izay mametraka eto ny mailaka avy amin'ny mpaka mpiasa; tsy mamaky zavatra hafa i Postulo. Ny hafatra rehetra vakiany dia asiana marika na afindra aorian'izay, na fantatra izy na tsia."
 
 #: src/postulo_imap/sync.py
 msgid "Password or app password"
-msgstr ""
+msgstr "Tenimiafina na tenimiafina fampiharana"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Postulo never reads the inbox. Name the folder your mail rule files jobs mail into."
-msgstr ""
+msgstr "Tsy mamaky ny boaty fandraisana mihitsy i Postulo. Omeo ny anaran'ny lahatahiry ametrahan'ny fitsipiky ny mailakao ny mailaka momba ny asa."
 
 #: src/postulo_imap/sync.py
 msgid "Recognised"
-msgstr ""
+msgstr "Fantatra"
 
 #: src/postulo_imap/sync.py
 msgid "Security"
-msgstr ""
+msgstr "Fiarovana"
 
 #: src/postulo_imap/sync.py
 msgid "Server"
-msgstr ""
+msgstr "Mpizara"
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "Sign-in refused. Check the username and the password."
-msgstr ""
+msgstr "Nolavina ny fidirana. Hamarino ny anaran'ny mpisera sy ny tenimiafina."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Signed in, but there is no folder called “%(folder)s”."
-msgstr ""
+msgstr "Tafiditra, saingy tsy misy lahatahiry antsoina hoe “%(folder)s”."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Signed in, but this server cannot move messages. Choose to flag them instead."
-msgstr ""
+msgstr "Tafiditra, saingy tsy afaka mamindra hafatra ity mpizara ity. Fidio ny hanisy marika azy ireo."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Signed in. %(count)d message in “%(folder)s” is waiting to be read."
 msgid_plural "Signed in. %(count)d messages in “%(folder)s” are waiting to be read."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Tafiditra. Hafatra %(count)d ao amin'ny “%(folder)s” no miandry hovakiana."
+msgstr[1] "Tafiditra. Hafatra %(count)d ao amin'ny “%(folder)s” no miandry hovakiana."
 
 #: src/postulo_imap/sync.py
 msgid "STARTTLS (port 143)"
-msgstr ""
+msgstr "STARTTLS (port 143)"
 
 #: src/postulo_imap/sync.py
 msgid "Subfolder"
-msgstr ""
+msgstr "Lahatahiry ambany"
 
 #: src/postulo_imap/matching.py
 msgid "the address of a contact"
-msgstr ""
+msgstr "ny adiresin'ny olona ifandraisana"
 
 #: src/postulo_imap/matching.py
 msgid "the company’s name in the message"
-msgstr ""
+msgstr "ny anaran'ny orinasa ao amin'ny hafatra"
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The folder “%(folder)s” could not be opened."
-msgstr ""
+msgstr "Tsy nety nosokafana ny lahatahiry “%(folder)s”."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused the search."
-msgstr ""
+msgstr "Nolavin'ny boaty mailaka ny fikarohana."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused to hand over the messages."
-msgstr ""
+msgstr "Nolavin'ny boaty mailaka ny hanome ny hafatra."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused to look for the folder."
-msgstr ""
+msgstr "Nolavin'ny boaty mailaka ny hitady ilay lahatahiry."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read but could not be flagged; the next pass will read them again."
-msgstr ""
+msgstr "Voavaky ny hafatra fa tsy nety nasiana marika; hovakian'ny fizahana manaraka indray izy ireo."
 
 #: src/postulo_imap/mailbox.py
-#, python-format
+#, fuzzy, python-format
 msgid "The messages were read but could not be moved to “%(folder)s”; the next pass will read them again."
-msgstr ""
+msgstr "Voavaky ny hafatra fa tsy nety nafindra tany amin'ny “%(folder)s”; hovakian'ny fizahana manaraka indray izy ireo."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read, but this server cannot move them; the next pass will read them again."
-msgstr ""
+msgstr "Voavaky ny hafatra, saingy tsy afaka mamindra azy ity mpizara ity; hovakian'ny fizahana manaraka indray izy ireo."
 
 #: src/postulo_imap/matching.py
 msgid "the role’s title in the message"
-msgstr ""
+msgstr "ny anaran'ny asa ao amin'ny hafatra"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "the sender’s web domain"
-msgstr ""
+msgstr "ny sehatra (domain) an-tranonkalan'ny mpandefa"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "This folder does not keep flags of its own, so Postulo remembers where the last pass stopped instead of flagging what it read."
-msgstr ""
+msgstr "Tsy mitahiry marika ho azy ity lahatahiry ity, ka tadidin'i Postulo ny toerana nijanonan'ny fizahana farany fa tsy asiany marika izay novakiany."
 
 #: src/postulo_imap/sync.py
 msgid "TLS (port 993)"
-msgstr ""
+msgstr "TLS (port 993)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Used only when messages are moved. Created if missing."
-msgstr ""
+msgstr "Ampiasaina rehefa afindra ny hafatra ihany. Noforonina raha tsy misy."
 
 #: src/postulo_imap/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Anaran'ny mpisera"

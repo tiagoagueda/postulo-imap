@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-imap\n"
-"PO-Revision-Date: 2026-10-22 21:52+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-23 08:51+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Zulu <https://translate.tiagoagueda.com/projects/postulo/plugin-imap/zu/>\n"
 "Language: zu\n"
 "MIME-Version: 1.0\n"
@@ -15,247 +15,267 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d could not be matched to an application; attach it by hand."
 msgid_plural "%(count)d could not be matched to an application; attach them by hand."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Okungu-%(count)d akukwazanga ukufaniswa nesicelo; kunamathisele ngesandla."
+msgstr[1] "Okungu-%(count)d akukwazanga ukufaniswa nesicelo; kunamathisele ngesandla."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "%(count)d message could not be read and was skipped."
 msgid_plural "%(count)d messages could not be read and were skipped."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Umlayezo ongu-%(count)d awukwazanga ukufundwa futhi weqiwe."
+msgstr[1] "Imilayezo engu-%(count)d ayikwazanga ukufundwa futhi yeqiwe."
 
 #: src/postulo_imap/sync.py
 msgid "A message with no subject"
-msgstr ""
+msgstr "Umlayezo ongenasihloko"
 
 #: src/postulo_imap/classifying.py
 msgid "a rejection"
-msgstr ""
+msgstr "ukwenqatshwa"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "a reply to a message already matched"
-msgstr ""
+msgstr "impendulo yomlayezo osuvele ufanisiwe"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "an acknowledgement"
-msgstr ""
+msgstr "ukuvuma ukutholwa"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "An app password wherever the server offers one; Gmail requires it with two-factor authentication on. Stored encrypted."
-msgstr ""
+msgstr "Iphasiwedi yohlelo lokusebenza noma kuphi lapho iseva iyinikeza khona; i-Gmail iyayidinga uma ukuqinisekisa ngezigaba ezimbili kuvuliwe. Igcinwa ibethelwe."
 
 #: src/postulo_imap/classifying.py
 msgid "an assessment"
-msgstr ""
+msgstr "ukuhlolwa"
 
 #: src/postulo_imap/classifying.py
 msgid "an invitation"
-msgstr ""
+msgstr "isimemo"
 
 #: src/postulo_imap/classifying.py
 msgid "an offer"
-msgstr ""
+msgstr "isinikezo"
 
 #: src/postulo_imap/mailbox.py
 msgid "Could not reach the server. Check the address, the port and the security."
-msgstr ""
+msgstr "Ayikwazanga ukufinyelela iseva. Hlola ikheli, iphothi nokuphepha."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Flag it with %(keyword)s"
-msgstr ""
+msgstr "Wufake ifulegi ngo-%(keyword)s"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Flagging is invisible in most clients and keeps each pass short. Leaving the mailbox untouched means a pass reads only the messages that arrived since the last one; nothing is suggested twice either way."
-msgstr ""
+msgstr "Ukufaka ifulegi akubonakali kumaklayenti amaningi futhi kugcina ukudlula ngakunye kufushane. Ukushiya ibhokisi leposi lingathintiwe kusho ukuthi ukudlula kufunda kuphela imilayezo efike kusukela ekudluleni kokugcina; akukho okuphakanyiswa kabili noma kanjani."
 
 #: src/postulo_imap/sync.py
 msgid "Folder to read"
-msgstr ""
+msgstr "Ifolda yokufunda"
 
 #: src/postulo_imap/sync.py
 msgid "For example imap.example.org."
-msgstr ""
+msgstr "Isibonelo imap.example.org."
 
 #: src/postulo_imap/sync.py
 msgid "From"
-msgstr ""
+msgstr "Kusukela"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Give a number of days between 1 and %(max)d."
-msgstr ""
+msgstr "Nikeza inani lezinsuku phakathi kuka-1 no-%(max)d."
 
 #: src/postulo_imap/sync.py
 msgid "Give a port between 1 and 65535, or leave it empty."
-msgstr ""
+msgstr "Nikeza iphothi phakathi kuka-1 no-65535, noma uyishiye ingenalutho."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "How many days of mail a pass considers."
-msgstr ""
+msgstr "Zingaki izinsuku zemeyili ezibhekwa ukudlula ngakunye."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Leave the mailbox untouched"
-msgstr ""
+msgstr "Shiya ibhokisi leposi lingathintiwe"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Left empty: 993 with TLS, 143 with STARTTLS."
-msgstr ""
+msgstr "Uma ishiywe ingenalutho: 993 nge-TLS, 143 nge-STARTTLS."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Look back"
-msgstr ""
+msgstr "Bheka emuva"
 
 #: src/postulo_imap/sync.py
 msgid "Mailbox (IMAP)"
-msgstr ""
+msgstr "Ibhokisi leposi (IMAP)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Matched by"
-msgstr ""
+msgstr "Kufaniswe ngo-"
 
 #: src/postulo_imap/sync.py
 msgid "Move it to a subfolder"
-msgstr ""
+msgstr "Wuyise kufolda engaphansi"
 
 #: src/postulo_imap/sync.py
 msgid "Name a subfolder other than the folder being read."
-msgstr ""
+msgstr "Bhala igama lefolda engaphansi engeyona ifolda efundwayo."
 
 #: src/postulo_imap/sync.py
 msgid "Name the folder to read. Postulo never reads the inbox."
-msgstr ""
+msgstr "Bhala igama lefolda okufanele ifundwe. I-Postulo ayikaze ifunde ibhokisi lokungenayo."
 
 #: src/postulo_imap/sync.py
 msgid "Name the subfolder to move messages to."
-msgstr ""
+msgstr "Bhala igama lefolda engaphansi okuzoyiswa kuyo imilayezo."
 
 #: src/postulo_imap/sync.py
 msgid "nothing yet"
-msgstr ""
+msgstr "akukho okwamanje"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Once read"
-msgstr ""
+msgstr "Uma usufundiwe"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "One folder, never the inbox. Make a rule on your mail server that files recruiter mail here; Postulo reads nothing else. Every message it reads is flagged or moved afterwards, whether or not it was recognised."
-msgstr ""
+msgstr "Ifolda eyodwa, hhayi ibhokisi lokungenayo. Yenza umthetho kuseva yakho yemeyili ofaka imeyili yabaqashi babasebenzi lapha; i-Postulo ayifundi lutho olunye. Wonke umlayezo eyifundayo ufakwa ifulegi noma uhanjiswe ngemva kwalokho, noma ngabe uqashelwe noma cha."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Password or app password"
-msgstr ""
+msgstr "Iphasiwedi noma iphasiwedi yohlelo lokusebenza"
 
 #: src/postulo_imap/sync.py
 msgid "Port"
-msgstr ""
+msgstr "Iphothi"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Postulo never reads the inbox. Name the folder your mail rule files jobs mail into."
-msgstr ""
+msgstr "I-Postulo ayikaze ifunde ibhokisi lokungenayo. Bhala igama lefolda umthetho wakho wemeyili ofaka kuyo imeyili yemisebenzi."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Recognised"
-msgstr ""
+msgstr "Kuqashelwe"
 
 #: src/postulo_imap/sync.py
 msgid "Security"
-msgstr ""
+msgstr "Ukuphepha"
 
 #: src/postulo_imap/sync.py
 msgid "Server"
-msgstr ""
+msgstr "Iseva"
 
 #: src/postulo_imap/mailbox.py
 msgid "Sign-in refused. Check the username and the password."
-msgstr ""
+msgstr "Ukungena ngemvume kwenqatshiwe. Hlola igama lomsebenzisi nephasiwedi."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in, but there is no folder called “%(folder)s”."
-msgstr ""
+msgstr "Ungene ngemvume, kodwa ayikho ifolda ebizwa ngokuthi “%(folder)s”."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Signed in, but this server cannot move messages. Choose to flag them instead."
-msgstr ""
+msgstr "Ungene ngemvume, kodwa le seva ayikwazi ukuhambisa imilayezo. Khetha ukuyifaka ifulegi esikhundleni salokho."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in. %(count)d message in “%(folder)s” is waiting to be read."
 msgid_plural "Signed in. %(count)d messages in “%(folder)s” are waiting to be read."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ungene ngemvume. Umlayezo ongu-%(count)d ku-“%(folder)s” ulinde ukufundwa."
+msgstr[1] "Ungene ngemvume. Imilayezo engu-%(count)d ku-“%(folder)s” ilinde ukufundwa."
 
 #: src/postulo_imap/sync.py
 msgid "STARTTLS (port 143)"
-msgstr ""
+msgstr "STARTTLS (iphothi 143)"
 
 #: src/postulo_imap/sync.py
 msgid "Subfolder"
-msgstr ""
+msgstr "Ifolda engaphansi"
 
 #: src/postulo_imap/matching.py
 msgid "the address of a contact"
-msgstr ""
+msgstr "ikheli loxhumana naye"
 
 #: src/postulo_imap/matching.py
 msgid "the company’s name in the message"
-msgstr ""
+msgstr "igama lenkampani emlayezweni"
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The folder “%(folder)s” could not be opened."
-msgstr ""
+msgstr "Ifolda “%(folder)s” ayikwazanga ukuvulwa."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused the search."
-msgstr ""
+msgstr "Ibhokisi leposi lenqabe usesho."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused to hand over the messages."
-msgstr ""
+msgstr "Ibhokisi leposi lenqabile ukunikeza imilayezo."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused to look for the folder."
-msgstr ""
+msgstr "Ibhokisi leposi lenqabile ukufuna ifolda."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read but could not be flagged; the next pass will read them again."
-msgstr ""
+msgstr "Imilayezo ifundiwe kodwa ayikwazanga ukufakwa ifulegi; ukudlula okulandelayo kuzophinde kuyifunde."
 
 #: src/postulo_imap/mailbox.py
-#, python-format
+#, fuzzy, python-format
 msgid "The messages were read but could not be moved to “%(folder)s”; the next pass will read them again."
-msgstr ""
+msgstr "Imilayezo ifundiwe kodwa ayikwazanga ukuyiswa ku-“%(folder)s”; ukudlula okulandelayo kuzophinde kuyifunde."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read, but this server cannot move them; the next pass will read them again."
-msgstr ""
+msgstr "Imilayezo ifundiwe, kodwa le seva ayikwazi ukuyihambisa; ukudlula okulandelayo kuzophinde kuyifunde."
 
 #: src/postulo_imap/matching.py
 msgid "the role’s title in the message"
-msgstr ""
+msgstr "isihloko sesikhundla emlayezweni"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "the sender’s web domain"
-msgstr ""
+msgstr "isizinda sewebhu somthumeli"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "This folder does not keep flags of its own, so Postulo remembers where the last pass stopped instead of flagging what it read."
-msgstr ""
+msgstr "Le folda ayigcini amafulegi ayo, ngakho i-Postulo ikhumbula lapho ukudlula kokugcina kumile khona esikhundleni sokufaka ifulegi kulokho ekufundile."
 
 #: src/postulo_imap/sync.py
 msgid "TLS (port 993)"
-msgstr ""
+msgstr "TLS (iphothi 993)"
 
 #: src/postulo_imap/sync.py
 msgid "Used only when messages are moved. Created if missing."
-msgstr ""
+msgstr "Isetshenziswa kuphela lapho imilayezo ihanjiswa. Iyadalwa uma ingekho."
 
 #: src/postulo_imap/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Igama lomsebenzisi"

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-imap\n"
-"PO-Revision-Date: 2026-10-22 21:52+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-23 06:48+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Somali <https://translate.tiagoagueda.com/projects/postulo/plugin-imap/so/>\n"
 "Language: so\n"
 "MIME-Version: 1.0\n"
@@ -15,247 +15,278 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d could not be matched to an application; attach it by hand."
 msgid_plural "%(count)d could not be matched to an application; attach them by hand."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d lama waafajin karin codsi; gacanta ku lifaaq."
+msgstr[1] "%(count)d lama waafajin karin codsi; gacanta ku lifaaq."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d message could not be read and was skipped."
 msgid_plural "%(count)d messages could not be read and were skipped."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d fariin lama akhriyi karin waana laga booday."
+msgstr[1] "%(count)d fariimood lama akhriyi karin waana laga booday."
 
 #: src/postulo_imap/sync.py
 msgid "A message with no subject"
-msgstr ""
+msgstr "Fariin aan mawduuc lahayn"
 
 #: src/postulo_imap/classifying.py
 msgid "a rejection"
-msgstr ""
+msgstr "diidmo"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "a reply to a message already matched"
-msgstr ""
+msgstr "jawaab fariin hore loo waafajiyay"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "an acknowledgement"
-msgstr ""
+msgstr "xaqiijin helitaan"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "An app password wherever the server offers one; Gmail requires it with two-factor authentication on. Stored encrypted."
-msgstr ""
+msgstr "Erayga sirta ah ee barnaamijka meel kasta oo seerfarku bixiyo; Gmail wuxuu u baahan yahay marka xaqiijinta laba-tallaabo ah ay daaran tahay. Waxaa loo kaydiyaa iyadoo la sir-qariyay."
 
 #: src/postulo_imap/classifying.py
 msgid "an assessment"
-msgstr ""
+msgstr "qiimayn"
 
 #: src/postulo_imap/classifying.py
 msgid "an invitation"
-msgstr ""
+msgstr "martiqaad"
 
 #: src/postulo_imap/classifying.py
 msgid "an offer"
-msgstr ""
+msgstr "dalab shaqo"
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "Could not reach the server. Check the address, the port and the security."
-msgstr ""
+msgstr "Seerfarka lama gaari karin. Hubi cinwaanka, dekedda iyo amniga."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Flag it with %(keyword)s"
-msgstr ""
+msgstr "Ku calaamadee %(keyword)s"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Flagging is invisible in most clients and keeps each pass short. Leaving the mailbox untouched means a pass reads only the messages that arrived since the last one; nothing is suggested twice either way."
-msgstr ""
+msgstr "Calaamadayntu kuma muuqato inta badan barnaamijyada iimaylka, waxayna wareeg kasta ka dhigtaa mid gaaban. Haddii sanduuqa iimaylka aan la taaban, wareeggu wuxuu akhriyaa oo keliya fariimaha yimid tan iyo kii ugu dambeeyay; labada siyoodba waxba laba jeer lama soo jeediyo."
 
 #: src/postulo_imap/sync.py
 msgid "Folder to read"
-msgstr ""
+msgstr "Galka la akhrinayo"
 
 #: src/postulo_imap/sync.py
 msgid "For example imap.example.org."
-msgstr ""
+msgstr "Tusaale ahaan imap.example.org."
 
 #: src/postulo_imap/sync.py
 msgid "From"
-msgstr ""
+msgstr "Ka yimid"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Give a number of days between 1 and %(max)d."
-msgstr ""
+msgstr "Sii tiro maalmood ah oo u dhaxaysa 1 iyo %(max)d."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Give a port between 1 and 65535, or leave it empty."
-msgstr ""
+msgstr "Sii deked u dhaxaysa 1 iyo 65535, ama ka tag bannaan."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "How many days of mail a pass considers."
-msgstr ""
+msgstr "Inta maalmood ee iimayl ah ee hal wareeg tixgeliyo."
 
 #: src/postulo_imap/sync.py
 msgid "Leave the mailbox untouched"
-msgstr ""
+msgstr "Sanduuqa iimaylka ha taaban"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Left empty: 993 with TLS, 143 with STARTTLS."
-msgstr ""
+msgstr "Haddii bannaan laga tago: 993 oo TLS ah, 143 oo STARTTLS ah."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Look back"
-msgstr ""
+msgstr "Muddada dib loo eegayo"
 
 #: src/postulo_imap/sync.py
 msgid "Mailbox (IMAP)"
-msgstr ""
+msgstr "Sanduuqa iimaylka (IMAP)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Matched by"
-msgstr ""
+msgstr "Waxaa lagu helay"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Move it to a subfolder"
-msgstr ""
+msgstr "U wareeji gal-hoosaad"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name a subfolder other than the folder being read."
-msgstr ""
+msgstr "Magacaw gal-hoosaad aan ahayn galka la akhriyayo."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name the folder to read. Postulo never reads the inbox."
-msgstr ""
+msgstr "Magacaw galka la akhriyayo. Postulo weligii ma akhriyo sanduuqa soo-gelinta."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name the subfolder to move messages to."
-msgstr ""
+msgstr "Magacaw gal-hoosaadka fariimaha loo wareejinayo."
 
 #: src/postulo_imap/sync.py
 msgid "nothing yet"
-msgstr ""
+msgstr "weli waxba"
 
 #: src/postulo_imap/sync.py
 msgid "Once read"
-msgstr ""
+msgstr "Marka la akhriyo"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "One folder, never the inbox. Make a rule on your mail server that files recruiter mail here; Postulo reads nothing else. Every message it reads is flagged or moved afterwards, whether or not it was recognised."
-msgstr ""
+msgstr "Hal gal, weligii ma aha sanduuqa soo-gelinta. Seerfarka iimaylkaaga ku samee xeer halkan dhiga iimaylka shaqaale-qorayaasha; Postulo wax kale ma akhriyo. Fariin kasta oo uu akhriyo waa la calaamadeeyaa ama waa la wareejiyaa kadib, haddii la aqoonsaday iyo haddii kaleba."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Password or app password"
-msgstr ""
+msgstr "Erayga sirta ah ama erayga sirta ah ee barnaamijka"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Postulo never reads the inbox. Name the folder your mail rule files jobs mail into."
-msgstr ""
+msgstr "Postulo weligii ma akhriyo sanduuqa soo-gelinta. Magacaw galka uu xeerka iimaylkaagu dhigo iimaylka shaqooyinka."
 
 #: src/postulo_imap/sync.py
 msgid "Recognised"
-msgstr ""
+msgstr "La aqoonsaday"
 
 #: src/postulo_imap/sync.py
 msgid "Security"
-msgstr ""
+msgstr "Amni"
 
 #: src/postulo_imap/sync.py
 msgid "Server"
-msgstr ""
+msgstr "Seerfar"
 
 #: src/postulo_imap/mailbox.py
 msgid "Sign-in refused. Check the username and the password."
-msgstr ""
+msgstr "Galitaanka waa la diiday. Hubi magaca isticmaalaha iyo erayga sirta ah."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Signed in, but there is no folder called “%(folder)s”."
-msgstr ""
+msgstr "Waa la galay, laakiin ma jiro gal la yiraahdo “%(folder)s”."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Signed in, but this server cannot move messages. Choose to flag them instead."
-msgstr ""
+msgstr "Waa la galay, laakiin seerfarkani ma wareejin karo fariimaha. Dooro inaad calaamadayso halkii."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Signed in. %(count)d message in “%(folder)s” is waiting to be read."
 msgid_plural "Signed in. %(count)d messages in “%(folder)s” are waiting to be read."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Waa la galay. %(count)d fariin oo ku jirta “%(folder)s” ayaa sugaysa in la akhriyo."
+msgstr[1] "Waa la galay. %(count)d fariimood oo ku jira “%(folder)s” ayaa sugaya in la akhriyo."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "STARTTLS (port 143)"
-msgstr ""
+msgstr "STARTTLS (port 143)"
 
 #: src/postulo_imap/sync.py
 msgid "Subfolder"
-msgstr ""
+msgstr "Gal-hoosaad"
 
 #: src/postulo_imap/matching.py
 msgid "the address of a contact"
-msgstr ""
+msgstr "cinwaanka xiriir"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "the company’s name in the message"
-msgstr ""
+msgstr "magaca shirkadda ee fariinta ku jira"
 
 #: src/postulo_imap/mailbox.py
-#, python-format
+#, fuzzy, python-format
 msgid "The folder “%(folder)s” could not be opened."
-msgstr ""
+msgstr "Galka “%(folder)s” lama furi karin."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused the search."
-msgstr ""
+msgstr "Sanduuqa iimaylku wuu diiday raadinta."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused to hand over the messages."
-msgstr ""
+msgstr "Sanduuqa iimaylku wuu diiday inuu bixiyo fariimaha."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused to look for the folder."
-msgstr ""
+msgstr "Sanduuqa iimaylku wuu diiday inuu raadiyo galka."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read but could not be flagged; the next pass will read them again."
-msgstr ""
+msgstr "Fariimaha waa la akhriyay laakiin lama calaamadayn karin; wareegga xiga ayaa mar kale akhrin doona."
 
 #: src/postulo_imap/mailbox.py
-#, python-format
+#, fuzzy, python-format
 msgid "The messages were read but could not be moved to “%(folder)s”; the next pass will read them again."
-msgstr ""
+msgstr "Fariimaha waa la akhriyay laakiin looma wareejin karin “%(folder)s”; wareegga xiga ayaa mar kale akhrin doona."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read, but this server cannot move them; the next pass will read them again."
-msgstr ""
+msgstr "Fariimaha waa la akhriyay, laakiin seerfarkani ma wareejin karo; wareegga xiga ayaa mar kale akhrin doona."
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "the role’s title in the message"
-msgstr ""
+msgstr "magaca jagada ee fariinta ku jira"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "the sender’s web domain"
-msgstr ""
+msgstr "domain-ka degelka ee diraha"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "This folder does not keep flags of its own, so Postulo remembers where the last pass stopped instead of flagging what it read."
-msgstr ""
+msgstr "Galkani ma hayo calaamado u gaar ah, sidaa darteed Postulo wuxuu xasuustaa meeshii uu wareeggii ugu dambeeyay ku joogsaday, halkii uu calaamadayn lahaa waxa uu akhriyay."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "TLS (port 993)"
-msgstr ""
+msgstr "TLS (port 993)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Used only when messages are moved. Created if missing."
-msgstr ""
+msgstr "Waxaa la isticmaalaa oo keliya marka fariimaha la wareejiyo. Waa la sameeyaa haddii uu maqan yahay."
 
 #: src/postulo_imap/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Magaca isticmaalaha"

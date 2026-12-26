@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-imap\n"
-"PO-Revision-Date: 2026-10-22 21:51+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-25 19:30+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Lingala <https://translate.tiagoagueda.com/projects/postulo/plugin-imap/ln/>\n"
 "Language: ln\n"
 "MIME-Version: 1.0\n"
@@ -18,244 +18,251 @@ msgstr ""
 #, python-format
 msgid "%(count)d could not be matched to an application; attach it by hand."
 msgid_plural "%(count)d could not be matched to an application; attach them by hand."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d ekoki kokangisama na demande te; bakisa yango yo moko."
+msgstr[1] "%(count)d ekoki kokangisama na demande te; bakisa yango yo moko."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "%(count)d message could not be read and was skipped."
 msgid_plural "%(count)d messages could not be read and were skipped."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Mesaje %(count)d etangami te mpe elekami."
+msgstr[1] "Bamesaje %(count)d etangami te mpe elekami."
 
 #: src/postulo_imap/sync.py
 msgid "A message with no subject"
-msgstr ""
+msgstr "Mesaje oyo ezangi likambo"
 
 #: src/postulo_imap/classifying.py
 msgid "a rejection"
-msgstr ""
+msgstr "refus"
 
 #: src/postulo_imap/matching.py
 msgid "a reply to a message already matched"
-msgstr ""
+msgstr "eyano na mesaje oyo esili kokangisama"
 
 #: src/postulo_imap/classifying.py
 msgid "an acknowledgement"
-msgstr ""
+msgstr "accusé de réception"
 
 #: src/postulo_imap/sync.py
 msgid "An app password wherever the server offers one; Gmail requires it with two-factor authentication on. Stored encrypted."
-msgstr ""
+msgstr "Mot de passe ya programme esika nyɔnsɔ serveur epɛsaka yango; Gmail esɛngaka yango soki authentification na biteni mibale epelisami. Ebombamaka na chiffrement."
 
 #: src/postulo_imap/classifying.py
 msgid "an assessment"
-msgstr ""
+msgstr "évaluation"
 
 #: src/postulo_imap/classifying.py
 msgid "an invitation"
-msgstr ""
+msgstr "libyangi"
 
 #: src/postulo_imap/classifying.py
 msgid "an offer"
-msgstr ""
+msgstr "proposition"
 
 #: src/postulo_imap/mailbox.py
 msgid "Could not reach the server. Check the address, the port and the security."
-msgstr ""
+msgstr "Serveur eyanoli te. Talela adrɛsi, port mpe libateli."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Flag it with %(keyword)s"
-msgstr ""
+msgstr "Tya yango elembo %(keyword)s"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Flagging is invisible in most clients and keeps each pass short. Leaving the mailbox untouched means a pass reads only the messages that arrived since the last one; nothing is suggested twice either way."
-msgstr ""
+msgstr "Elembo emonanaka te na ba-programme mingi ya e-mail mpe esalaka ete mbala moko na moko ezala mokuse. Kobongola eloko te na boîte e-mail elakisi ete mbala moko na moko etangaka kaka bamesaje oyo eyaki banda mbala ya nsuka; na ndenge nyɔnsɔ mibale, likanisi moko te epɛsamaka mbala mibale."
 
 #: src/postulo_imap/sync.py
 msgid "Folder to read"
-msgstr ""
+msgstr "Dossier ya kotanga"
 
 #: src/postulo_imap/sync.py
 msgid "For example imap.example.org."
-msgstr ""
+msgstr "Na ndakisa imap.example.org."
 
 #: src/postulo_imap/sync.py
 msgid "From"
-msgstr ""
+msgstr "Euti epai ya"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Give a number of days between 1 and %(max)d."
-msgstr ""
+msgstr "Pɛsa motango ya mikɔlɔ banda 1 kino %(max)d."
 
 #: src/postulo_imap/sync.py
 msgid "Give a port between 1 and 65535, or leave it empty."
-msgstr ""
+msgstr "Pɛsa port banda 1 kino 65535, to tika mpamba."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "How many days of mail a pass considers."
-msgstr ""
+msgstr "Mikɔlɔ boni ya ba-e-mail oyo Postulo etalaka mbala moko na moko."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Leave the mailbox untouched"
-msgstr ""
+msgstr "Kobongola eloko te na boîte e-mail"
 
 #: src/postulo_imap/sync.py
 msgid "Left empty: 993 with TLS, 143 with STARTTLS."
-msgstr ""
+msgstr "Soki etikali mpamba: 993 na TLS, 143 na STARTTLS."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Look back"
-msgstr ""
+msgstr "Kozonga nsima na mikɔlɔ boni"
 
 #: src/postulo_imap/sync.py
 msgid "Mailbox (IMAP)"
-msgstr ""
+msgstr "Boîte e-mail (IMAP)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Matched by"
-msgstr ""
+msgstr "Eyokanisami na nzela ya"
 
 #: src/postulo_imap/sync.py
 msgid "Move it to a subfolder"
-msgstr ""
+msgstr "Tya yango na sous-dossier"
 
 #: src/postulo_imap/sync.py
 msgid "Name a subfolder other than the folder being read."
-msgstr ""
+msgstr "Koma nkombo ya sous-dossier oyo ekeseni na dossier oyo ezali kotangama."
 
 #: src/postulo_imap/sync.py
 msgid "Name the folder to read. Postulo never reads the inbox."
-msgstr ""
+msgstr "Koma nkombo ya dossier ya kotanga. Postulo etangaka boîte de réception ata mokɔlɔ moko te."
 
 #: src/postulo_imap/sync.py
 msgid "Name the subfolder to move messages to."
-msgstr ""
+msgstr "Koma nkombo ya sous-dossier oyo bamesaje esengeli kokɛndɛ."
 
 #: src/postulo_imap/sync.py
 msgid "nothing yet"
-msgstr ""
+msgstr "eloko te naino"
 
 #: src/postulo_imap/sync.py
 msgid "Once read"
-msgstr ""
+msgstr "Nsima ya kotanga"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "One folder, never the inbox. Make a rule on your mail server that files recruiter mail here; Postulo reads nothing else. Every message it reads is flagged or moved afterwards, whether or not it was recognised."
-msgstr ""
+msgstr "Dossier mɔkɔ, boîte de réception te. Sala mobeko na serveur ya e-mail na yo oyo etyaka ba-e-mail ya ba-recruteur awa; Postulo etangaka eloko mosusu te. Mesaje nyɔnsɔ oyo etangi etyamaka elembo to ebongolamaka esika na nsima, ezala eyebanaki to te."
 
 #: src/postulo_imap/sync.py
 msgid "Password or app password"
-msgstr ""
+msgstr "Mot de passe to mot de passe ya programme"
 
 #: src/postulo_imap/sync.py
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: src/postulo_imap/sync.py
 msgid "Postulo never reads the inbox. Name the folder your mail rule files jobs mail into."
-msgstr ""
+msgstr "Postulo etangaka boîte de réception ata mokɔlɔ moko te. Koma nkombo ya dossier oyo mobeko ya e-mail na yo etyaka ba-e-mail ya mosala."
 
 #: src/postulo_imap/sync.py
 msgid "Recognised"
-msgstr ""
+msgstr "Eyebani"
 
 #: src/postulo_imap/sync.py
 msgid "Security"
-msgstr ""
+msgstr "Libateli"
 
 #: src/postulo_imap/sync.py
 msgid "Server"
-msgstr ""
+msgstr "Serveur"
 
 #: src/postulo_imap/mailbox.py
 msgid "Sign-in refused. Check the username and the password."
-msgstr ""
+msgstr "Kokɔta eboyami. Talela nkombo ya mosaleli mpe mot de passe."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in, but there is no folder called “%(folder)s”."
-msgstr ""
+msgstr "Okɔti, kasi dossier na nkombo “%(folder)s” ezali te."
 
 #: src/postulo_imap/sync.py
 msgid "Signed in, but this server cannot move messages. Choose to flag them instead."
-msgstr ""
+msgstr "Okɔti, kasi serveur oyo ekoki kobongola bamesaje esika te. Pona kotya yango elembo."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in. %(count)d message in “%(folder)s” is waiting to be read."
 msgid_plural "Signed in. %(count)d messages in “%(folder)s” are waiting to be read."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Okɔti. Mesaje %(count)d na “%(folder)s” ezali kozela kotangama."
+msgstr[1] "Okɔti. Bamesaje %(count)d na “%(folder)s” ezali kozela kotangama."
 
 #: src/postulo_imap/sync.py
 msgid "STARTTLS (port 143)"
-msgstr ""
+msgstr "STARTTLS (port 143)"
 
 #: src/postulo_imap/sync.py
 msgid "Subfolder"
-msgstr ""
+msgstr "Sous-dossier"
 
 #: src/postulo_imap/matching.py
 msgid "the address of a contact"
-msgstr ""
+msgstr "adrɛsi ya contact"
 
 #: src/postulo_imap/matching.py
 msgid "the company’s name in the message"
-msgstr ""
+msgstr "nkombo ya kompani na mesaje"
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The folder “%(folder)s” could not be opened."
-msgstr ""
+msgstr "Dossier “%(folder)s” ekoki kofungwama te."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused the search."
-msgstr ""
+msgstr "Boîte e-mail eboyi boluki."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused to hand over the messages."
-msgstr ""
+msgstr "Boîte e-mail eboyi kopɛsa bamesaje."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused to look for the folder."
-msgstr ""
+msgstr "Boîte e-mail eboyi koluka dossier."
 
 #: src/postulo_imap/mailbox.py
 msgid "The messages were read but could not be flagged; the next pass will read them again."
-msgstr ""
+msgstr "Bamesaje etangami kasi elongi te kotya yango elembo; mbala oyo elandi ekotanga yango lisusu."
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The messages were read but could not be moved to “%(folder)s”; the next pass will read them again."
-msgstr ""
+msgstr "Bamesaje etangami kasi elongi te komema yango na “%(folder)s”; mbala oyo elandi ekotanga yango lisusu."
 
 #: src/postulo_imap/mailbox.py
 msgid "The messages were read, but this server cannot move them; the next pass will read them again."
-msgstr ""
+msgstr "Bamesaje etangami, kasi serveur oyo ekoki kobongola yango esika te; mbala oyo elandi ekotanga yango lisusu."
 
 #: src/postulo_imap/matching.py
 msgid "the role’s title in the message"
-msgstr ""
+msgstr "nkombo ya poste ya mosala na mesaje"
 
 #: src/postulo_imap/matching.py
 msgid "the sender’s web domain"
-msgstr ""
+msgstr "domaine Internet ya motindi"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "This folder does not keep flags of its own, so Postulo remembers where the last pass stopped instead of flagging what it read."
-msgstr ""
+msgstr "Dossier oyo ebombaka bilembo na yango moko te, yango wana Postulo ekanisaka esika mbala ya nsuka esukaki, na esika ya kotya elembo na oyo etangi."
 
 #: src/postulo_imap/sync.py
 msgid "TLS (port 993)"
-msgstr ""
+msgstr "TLS (port 993)"
 
 #: src/postulo_imap/sync.py
 msgid "Used only when messages are moved. Created if missing."
-msgstr ""
+msgstr "Esalelamaka kaka soki bamesaje ebongoli esika. Esalemaka soki ezali te."
 
 #: src/postulo_imap/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Nkombo ya mosaleli"
