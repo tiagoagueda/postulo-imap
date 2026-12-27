@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-imap\n"
-"PO-Revision-Date: 2026-10-22 21:51+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-23 08:34+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Afrikaans <https://translate.tiagoagueda.com/projects/postulo/plugin-imap/af/>\n"
 "Language: af\n"
 "MIME-Version: 1.0\n"
@@ -18,244 +18,244 @@ msgstr ""
 #, python-format
 msgid "%(count)d could not be matched to an application; attach it by hand."
 msgid_plural "%(count)d could not be matched to an application; attach them by hand."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d kon nie aan ’n aansoek gekoppel word nie; heg dit met die hand aan."
+msgstr[1] "%(count)d kon nie aan ’n aansoek gekoppel word nie; heg hulle met die hand aan."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "%(count)d message could not be read and was skipped."
 msgid_plural "%(count)d messages could not be read and were skipped."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d boodskap kon nie gelees word nie en is oorgeslaan."
+msgstr[1] "%(count)d boodskappe kon nie gelees word nie en is oorgeslaan."
 
 #: src/postulo_imap/sync.py
 msgid "A message with no subject"
-msgstr ""
+msgstr "’n Boodskap sonder onderwerp"
 
 #: src/postulo_imap/classifying.py
 msgid "a rejection"
-msgstr ""
+msgstr "’n afwysing"
 
 #: src/postulo_imap/matching.py
 msgid "a reply to a message already matched"
-msgstr ""
+msgstr "’n antwoord op ’n boodskap wat reeds gekoppel is"
 
 #: src/postulo_imap/classifying.py
 msgid "an acknowledgement"
-msgstr ""
+msgstr "’n ontvangserkenning"
 
 #: src/postulo_imap/sync.py
 msgid "An app password wherever the server offers one; Gmail requires it with two-factor authentication on. Stored encrypted."
-msgstr ""
+msgstr "’n Toepassingswagwoord waar die bediener ook al een bied; Gmail vereis dit wanneer tweefaktor-verifikasie aan is. Geënkripteer gestoor."
 
 #: src/postulo_imap/classifying.py
 msgid "an assessment"
-msgstr ""
+msgstr "’n assessering"
 
 #: src/postulo_imap/classifying.py
 msgid "an invitation"
-msgstr ""
+msgstr "’n uitnodiging"
 
 #: src/postulo_imap/classifying.py
 msgid "an offer"
-msgstr ""
+msgstr "’n aanbod"
 
 #: src/postulo_imap/mailbox.py
 msgid "Could not reach the server. Check the address, the port and the security."
-msgstr ""
+msgstr "Kon nie die bediener bereik nie. Gaan die adres, die poort en die sekuriteit na."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Flag it with %(keyword)s"
-msgstr ""
+msgstr "Merk dit met %(keyword)s"
 
 #: src/postulo_imap/sync.py
 msgid "Flagging is invisible in most clients and keeps each pass short. Leaving the mailbox untouched means a pass reads only the messages that arrived since the last one; nothing is suggested twice either way."
-msgstr ""
+msgstr "Merk is in die meeste kliënte onsigbaar en hou elke deurgang kort. As die posbus onaangeraak gelaat word, lees ’n deurgang net die boodskappe wat sedert die vorige een aangekom het; niks word in elk geval twee keer voorgestel nie."
 
 #: src/postulo_imap/sync.py
 msgid "Folder to read"
-msgstr ""
+msgstr "Vouer om te lees"
 
 #: src/postulo_imap/sync.py
 msgid "For example imap.example.org."
-msgstr ""
+msgstr "Byvoorbeeld imap.example.org."
 
 #: src/postulo_imap/sync.py
 msgid "From"
-msgstr ""
+msgstr "Van"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Give a number of days between 1 and %(max)d."
-msgstr ""
+msgstr "Gee ’n aantal dae tussen 1 en %(max)d."
 
 #: src/postulo_imap/sync.py
 msgid "Give a port between 1 and 65535, or leave it empty."
-msgstr ""
+msgstr "Gee ’n poort tussen 1 en 65535, of laat dit leeg."
 
 #: src/postulo_imap/sync.py
 msgid "How many days of mail a pass considers."
-msgstr ""
+msgstr "Hoeveel dae se e-pos ’n deurgang oorweeg."
 
 #: src/postulo_imap/sync.py
 msgid "Leave the mailbox untouched"
-msgstr ""
+msgstr "Laat die posbus onaangeraak"
 
 #: src/postulo_imap/sync.py
 msgid "Left empty: 993 with TLS, 143 with STARTTLS."
-msgstr ""
+msgstr "Leeg gelaat: 993 met TLS, 143 met STARTTLS."
 
 #: src/postulo_imap/sync.py
 msgid "Look back"
-msgstr ""
+msgstr "Kyk terug"
 
 #: src/postulo_imap/sync.py
 msgid "Mailbox (IMAP)"
-msgstr ""
+msgstr "Posbus (IMAP)"
 
 #: src/postulo_imap/sync.py
 msgid "Matched by"
-msgstr ""
+msgstr "Gepas deur"
 
 #: src/postulo_imap/sync.py
 msgid "Move it to a subfolder"
-msgstr ""
+msgstr "Skuif dit na ’n subvouer"
 
 #: src/postulo_imap/sync.py
 msgid "Name a subfolder other than the folder being read."
-msgstr ""
+msgstr "Noem ’n ander subvouer as die vouer wat gelees word."
 
 #: src/postulo_imap/sync.py
 msgid "Name the folder to read. Postulo never reads the inbox."
-msgstr ""
+msgstr "Noem die vouer om te lees. Postulo lees nooit die inkassie nie."
 
 #: src/postulo_imap/sync.py
 msgid "Name the subfolder to move messages to."
-msgstr ""
+msgstr "Noem die subvouer om boodskappe na te skuif."
 
 #: src/postulo_imap/sync.py
 msgid "nothing yet"
-msgstr ""
+msgstr "nog niks"
 
 #: src/postulo_imap/sync.py
 msgid "Once read"
-msgstr ""
+msgstr "Sodra gelees"
 
 #: src/postulo_imap/sync.py
 msgid "One folder, never the inbox. Make a rule on your mail server that files recruiter mail here; Postulo reads nothing else. Every message it reads is flagged or moved afterwards, whether or not it was recognised."
-msgstr ""
+msgstr "Een vouer, nooit die inkassie nie. Maak ’n reël op jou e-posbediener wat e-pos van werwers hier liasseer; Postulo lees niks anders nie. Elke boodskap wat dit lees, word daarna gemerk of geskuif, of dit herken is of nie."
 
 #: src/postulo_imap/sync.py
 msgid "Password or app password"
-msgstr ""
+msgstr "Wagwoord of toepassingswagwoord"
 
 #: src/postulo_imap/sync.py
 msgid "Port"
-msgstr ""
+msgstr "Poort"
 
 #: src/postulo_imap/sync.py
 msgid "Postulo never reads the inbox. Name the folder your mail rule files jobs mail into."
-msgstr ""
+msgstr "Postulo lees nooit die inkassie nie. Noem die vouer waarin jou e-posreël werk-e-pos liasseer."
 
 #: src/postulo_imap/sync.py
 msgid "Recognised"
-msgstr ""
+msgstr "Herken"
 
 #: src/postulo_imap/sync.py
 msgid "Security"
-msgstr ""
+msgstr "Sekuriteit"
 
 #: src/postulo_imap/sync.py
 msgid "Server"
-msgstr ""
+msgstr "Bediener"
 
 #: src/postulo_imap/mailbox.py
 msgid "Sign-in refused. Check the username and the password."
-msgstr ""
+msgstr "Aanmelding geweier. Gaan die gebruikersnaam en die wagwoord na."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in, but there is no folder called “%(folder)s”."
-msgstr ""
+msgstr "Aangemeld, maar daar is geen vouer met die naam “%(folder)s” nie."
 
 #: src/postulo_imap/sync.py
 msgid "Signed in, but this server cannot move messages. Choose to flag them instead."
-msgstr ""
+msgstr "Aangemeld, maar hierdie bediener kan nie boodskappe skuif nie. Kies eerder om hulle te merk."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in. %(count)d message in “%(folder)s” is waiting to be read."
 msgid_plural "Signed in. %(count)d messages in “%(folder)s” are waiting to be read."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Aangemeld. %(count)d boodskap in “%(folder)s” wag om gelees te word."
+msgstr[1] "Aangemeld. %(count)d boodskappe in “%(folder)s” wag om gelees te word."
 
 #: src/postulo_imap/sync.py
 msgid "STARTTLS (port 143)"
-msgstr ""
+msgstr "STARTTLS (poort 143)"
 
 #: src/postulo_imap/sync.py
 msgid "Subfolder"
-msgstr ""
+msgstr "Subvouer"
 
 #: src/postulo_imap/matching.py
 msgid "the address of a contact"
-msgstr ""
+msgstr "die adres van ’n kontak"
 
 #: src/postulo_imap/matching.py
 msgid "the company’s name in the message"
-msgstr ""
+msgstr "die maatskappy se naam in die boodskap"
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The folder “%(folder)s” could not be opened."
-msgstr ""
+msgstr "Die vouer “%(folder)s” kon nie oopgemaak word nie."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused the search."
-msgstr ""
+msgstr "Die posbus het die soektog geweier."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused to hand over the messages."
-msgstr ""
+msgstr "Die posbus het geweier om die boodskappe te oorhandig."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused to look for the folder."
-msgstr ""
+msgstr "Die posbus het geweier om na die vouer te soek."
 
 #: src/postulo_imap/mailbox.py
 msgid "The messages were read but could not be flagged; the next pass will read them again."
-msgstr ""
+msgstr "Die boodskappe is gelees, maar kon nie gemerk word nie; die volgende deurgang sal hulle weer lees."
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The messages were read but could not be moved to “%(folder)s”; the next pass will read them again."
-msgstr ""
+msgstr "Die boodskappe is gelees, maar kon nie na “%(folder)s” geskuif word nie; die volgende deurgang sal hulle weer lees."
 
 #: src/postulo_imap/mailbox.py
 msgid "The messages were read, but this server cannot move them; the next pass will read them again."
-msgstr ""
+msgstr "Die boodskappe is gelees, maar hierdie bediener kan hulle nie skuif nie; die volgende deurgang sal hulle weer lees."
 
 #: src/postulo_imap/matching.py
 msgid "the role’s title in the message"
-msgstr ""
+msgstr "die rol se titel in die boodskap"
 
 #: src/postulo_imap/matching.py
 msgid "the sender’s web domain"
-msgstr ""
+msgstr "die afsender se webdomein"
 
 #: src/postulo_imap/sync.py
 msgid "This folder does not keep flags of its own, so Postulo remembers where the last pass stopped instead of flagging what it read."
-msgstr ""
+msgstr "Hierdie vouer hou nie sy eie merke nie, dus onthou Postulo eerder waar die vorige deurgang gestop het as om te merk wat dit gelees het."
 
 #: src/postulo_imap/sync.py
 msgid "TLS (port 993)"
-msgstr ""
+msgstr "TLS (poort 993)"
 
 #: src/postulo_imap/sync.py
 msgid "Used only when messages are moved. Created if missing."
-msgstr ""
+msgstr "Word net gebruik wanneer boodskappe geskuif word. Geskep as dit ontbreek."
 
 #: src/postulo_imap/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Gebruikersnaam"

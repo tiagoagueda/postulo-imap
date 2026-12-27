@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-imap\n"
-"PO-Revision-Date: 2026-11-01 14:35+0000\n"
+"PO-Revision-Date: 2026-12-23 02:04+0000\n"
 "Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Swahili <https://translate.tiagoagueda.com/projects/postulo/plugin-imap/sw/>\n"
 "Language: sw\n"
@@ -15,295 +15,247 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_imap/sync.py
-#, fuzzy, python-format
+#, python-format
 msgid "%(count)d could not be matched to an application; attach it by hand."
 msgid_plural "%(count)d could not be matched to an application; attach them by hand."
 msgstr[0] "%(count)d haikuweza kulinganishwa na ombi; iambatishe mwenyewe."
 msgstr[1] "%(count)d hazikuweza kulinganishwa na maombi; ziambatishe mwenyewe."
 
 #: src/postulo_imap/sync.py
-#, fuzzy, python-format
+#, python-format
 msgid "%(count)d message could not be read and was skipped."
 msgid_plural "%(count)d messages could not be read and were skipped."
 msgstr[0] "Ujumbe %(count)d haukuweza kusomwa na umerukwa."
 msgstr[1] "Jumbe %(count)d hazikuweza kusomwa na zimerukwa."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "A message with no subject"
-msgstr "Ujumbe ambao hauna kichwa"
+msgstr "Ujumbe usio na kichwa"
 
 #: src/postulo_imap/classifying.py
-#, fuzzy
 msgid "a rejection"
-msgstr "kukataa kwa"
+msgstr "kukataliwa"
 
 #: src/postulo_imap/matching.py
-#, fuzzy
 msgid "a reply to a message already matched"
-msgstr "majibu ya ujumbe ambao tayari"
+msgstr "jibu kwa ujumbe ambao tayari umelinganishwa"
 
 #: src/postulo_imap/classifying.py
-#, fuzzy
 msgid "an acknowledgement"
-msgstr "utambuzi wa"
+msgstr "uthibitisho wa kupokelewa"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "An app password wherever the server offers one; Gmail requires it with two-factor authentication on. Stored encrypted."
-msgstr "Neno la siri la programu popote seva inapotoa moja; Gmail inahitaji na uthibitishaji wa sababu mbili. Hifadhi ya encrypted."
+msgstr "Nenosiri la programu popote seva inapolitoa; Gmail inalihitaji uthibitishaji wa hatua mbili ukiwa umewashwa. Huhifadhiwa kwa usimbaji fiche."
 
 #: src/postulo_imap/classifying.py
-#, fuzzy
 msgid "an assessment"
-msgstr "uchunguzi wa"
+msgstr "tathmini"
 
 #: src/postulo_imap/classifying.py
-#, fuzzy
 msgid "an invitation"
-msgstr "wito wa"
+msgstr "mwaliko"
 
 #: src/postulo_imap/classifying.py
-#, fuzzy
 msgid "an offer"
-msgstr "kutoa kwa"
+msgstr "ofa ya kazi"
 
 #: src/postulo_imap/mailbox.py
-#, fuzzy
 msgid "Could not reach the server. Check the address, the port and the security."
-msgstr "Nimeshindwa kuingia kwenye server Angalia anwani, bandari na usalama."
+msgstr "Imeshindwa kufikia seva. Kagua anwani, mlango (port) na usalama."
 
 #: src/postulo_imap/sync.py
-#, fuzzy, python-format
+#, python-format
 msgid "Flag it with %(keyword)s"
 msgstr "Iwekee alama %(keyword)s"
 
 #: src/postulo_imap/sync.py
 msgid "Flagging is invisible in most clients and keeps each pass short. Leaving the mailbox untouched means a pass reads only the messages that arrived since the last one; nothing is suggested twice either way."
-msgstr ""
+msgstr "Kuweka alama hakuonekani katika programu nyingi za barua pepe na hufanya kila mzunguko uwe mfupi. Kuacha kisanduku cha barua bila kuguswa kunamaanisha mzunguko husoma tu jumbe zilizofika tangu ule wa mwisho; kwa njia zote mbili hakuna kinachopendekezwa mara mbili."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Folder to read"
-msgstr "Bonyeza ili kusoma"
+msgstr "Folda ya kusoma"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "For example imap.example.org."
 msgstr "Kwa mfano imap.example.org."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "From"
-msgstr "Kutoka kwa"
+msgstr "Kutoka"
 
 #: src/postulo_imap/sync.py
-#, fuzzy, python-format
+#, python-format
 msgid "Give a number of days between 1 and %(max)d."
 msgstr "Weka idadi ya siku kati ya 1 na %(max)d."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Give a port between 1 and 65535, or leave it empty."
-msgstr "Weka bandari kati ya 1 na 65535, au uiruhusu tupu."
+msgstr "Weka mlango kati ya 1 na 65535, au uache wazi."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "How many days of mail a pass considers."
-msgstr "Ni siku ngapi za barua pepe zinazingatia."
+msgstr "Ni siku ngapi za barua kila mzunguko unazingatia."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Leave the mailbox untouched"
-msgstr "Weka sanduku la barua pepe bila usajili"
+msgstr "Usiguse sanduku la barua"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Left empty: 993 with TLS, 143 with STARTTLS."
-msgstr "Kushoto tupu: 993 na TLS, 143 na STARTTLS."
+msgstr "Ikiachwa wazi: 993 kwa TLS, 143 kwa STARTTLS."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Look back"
 msgstr "Angalia nyuma"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Mailbox (IMAP)"
-msgstr "Mailbox (IMAP)"
+msgstr "Sanduku la barua (IMAP)"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Matched by"
-msgstr "Kuingiliana na"
+msgstr "Imelinganishwa kwa"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Move it to a subfolder"
-msgstr "Nenda kwenye subfolder"
+msgstr "Uhamishe kwenye folda ndogo"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Name a subfolder other than the folder being read."
-msgstr "Chagua jina la kikoa badala ya kusoma."
+msgstr "Taja folda ndogo tofauti na folda inayosomwa."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Name the folder to read. Postulo never reads the inbox."
-msgstr "Bonyeza jina la folda ili kusoma. Lowassa hajawahi kuandika barua ya kujiuzulu."
+msgstr "Taja folda ya kusoma. Postulo haisomi kikasha kamwe."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Name the subfolder to move messages to."
-msgstr "Ingiza jina la kikundi ili kutuma ujumbe."
+msgstr "Taja folda ndogo ya kuhamishia jumbe."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "nothing yet"
 msgstr "hakuna chochote bado"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Once read"
-msgstr "Baada ya kusoma"
+msgstr "Baada ya kusomwa"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "One folder, never the inbox. Make a rule on your mail server that files recruiter mail here; Postulo reads nothing else. Every message it reads is flagged or moved afterwards, whether or not it was recognised."
-msgstr "Picha zote na Wizara ya Mambo ya Ndani ya Nchi. Fanya utawala kwenye seva yako ya barua pepe ambayo faili za kuajiri barua hapa; Postulo haisoma chochote kingine. Kila ujumbe unaosoma una bendera au huhamishwa baadaye, iwe imetambuliwa au la."
+msgstr "Folda moja, kamwe si kikasha. Weka kanuni kwenye seva yako ya barua inayoweka barua za waajiri hapa; Postulo haisomi kitu kingine. Kila ujumbe inaousoma huwekewa alama au huhamishwa baadaye, uwe umetambuliwa au la."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Password or app password"
-msgstr "Password au Password ya App"
+msgstr "Nenosiri au nenosiri la programu"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Port"
-msgstr "Port"
+msgstr "Mlango (port)"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Postulo never reads the inbox. Name the folder your mail rule files jobs mail into."
-msgstr "Lowassa hajawahi kuandika barua ya kujiuzulu. Ingiza jina la folda yako ya utawala wa barua pepe ya kazi."
+msgstr "Postulo haisomi kikasha kamwe. Taja folda ambayo kanuni yako ya barua huweka ndani yake barua za kazi."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Recognised"
-msgstr "Kutambuliwa"
+msgstr "Imetambuliwa"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Security"
 msgstr "Usalama"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Server"
-msgstr "Server"
+msgstr "Seva"
 
 #: src/postulo_imap/mailbox.py
-#, fuzzy
 msgid "Sign-in refused. Check the username and the password."
-msgstr "Barua ilikataa. Angalia jina la mtumiaji na password."
+msgstr "Kuingia kumekataliwa. Kagua jina la mtumiaji na nenosiri."
 
 #: src/postulo_imap/sync.py
-#, fuzzy, python-format
+#, python-format
 msgid "Signed in, but there is no folder called “%(folder)s”."
 msgstr "Umeingia, lakini hakuna folda inayoitwa “%(folder)s”."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Signed in, but this server cannot move messages. Choose to flag them instead."
-msgstr "Kuingia, lakini seva hii haiwezi kuhamisha ujumbe. Chagua bendera yako badala yake."
+msgstr "Umeingia, lakini seva hii haiwezi kuhamisha jumbe. Chagua kuziwekea alama badala yake."
 
 #: src/postulo_imap/sync.py
-#, fuzzy, python-format
+#, python-format
 msgid "Signed in. %(count)d message in “%(folder)s” is waiting to be read."
 msgid_plural "Signed in. %(count)d messages in “%(folder)s” are waiting to be read."
 msgstr[0] "Umeingia. Ujumbe %(count)d katika “%(folder)s” unasubiri kusomwa."
 msgstr[1] "Umeingia. Jumbe %(count)d katika “%(folder)s” zinasubiri kusomwa."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "STARTTLS (port 143)"
-msgstr "Uwanja wa Ndege (port 143)"
+msgstr "STARTTLS (mlango 143)"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Subfolder"
-msgstr "Wa"
+msgstr "Folda ndogo"
 
 #: src/postulo_imap/matching.py
-#, fuzzy
 msgid "the address of a contact"
-msgstr "anwani ya kuwasiliana"
+msgstr "anwani ya mwasiliani"
 
 #: src/postulo_imap/matching.py
-#, fuzzy
 msgid "the company’s name in the message"
 msgstr "jina la kampuni katika ujumbe"
 
 #: src/postulo_imap/mailbox.py
-#, fuzzy, python-format
+#, python-format
 msgid "The folder “%(folder)s” could not be opened."
 msgstr "Folda “%(folder)s” haikuweza kufunguliwa."
 
 #: src/postulo_imap/mailbox.py
-#, fuzzy
 msgid "The mailbox refused the search."
-msgstr "Gazeti hilo lilikataa uchunguzi huo."
+msgstr "Sanduku la barua limekataa utafutaji."
 
 #: src/postulo_imap/mailbox.py
-#, fuzzy
 msgid "The mailbox refused to hand over the messages."
-msgstr "Kundi hilo lilikataa kutoa ujumbe huo."
+msgstr "Sanduku la barua limekataa kutoa jumbe."
 
 #: src/postulo_imap/mailbox.py
-#, fuzzy
 msgid "The mailbox refused to look for the folder."
 msgstr "Sanduku la barua lilikataa kutafuta folda."
 
 #: src/postulo_imap/mailbox.py
-#, fuzzy
 msgid "The messages were read but could not be flagged; the next pass will read them again."
-msgstr "Ujumbe ulisomwa lakini haukuweza kupeperusha bendera; ujumbe ufuatao utasomwa tena."
+msgstr "Jumbe zilisomwa lakini hazikuweza kuwekewa alama; mzunguko ujao utazisoma tena."
 
 #: src/postulo_imap/mailbox.py
-#, fuzzy, python-format
+#, python-format
 msgid "The messages were read but could not be moved to “%(folder)s”; the next pass will read them again."
 msgstr "Jumbe zilisomwa lakini hazikuweza kuhamishiwa “%(folder)s”; mzunguko ujao utazisoma tena."
 
 #: src/postulo_imap/mailbox.py
-#, fuzzy
 msgid "The messages were read, but this server cannot move them; the next pass will read them again."
-msgstr "Ujumbe ulisomwa, lakini seva hii haiwezi kuwahamisha; kupita ijayo itasoma tena."
+msgstr "Jumbe zilisomwa, lakini seva hii haiwezi kuzihamisha; mzunguko ujao utazisoma tena."
 
 #: src/postulo_imap/matching.py
-#, fuzzy
 msgid "the role’s title in the message"
-msgstr "jina la mhusika katika ujumbe"
+msgstr "cheo cha nafasi ya kazi katika ujumbe"
 
 #: src/postulo_imap/matching.py
-#, fuzzy
 msgid "the sender’s web domain"
-msgstr "domain ya mtumiaji"
+msgstr "kikoa cha wavuti cha mtumaji"
 
 #: src/postulo_imap/sync.py
 msgid "This folder does not keep flags of its own, so Postulo remembers where the last pass stopped instead of flagging what it read."
-msgstr ""
+msgstr "Folda hii haihifadhi alama zake yenyewe, kwa hiyo Postulo hukumbuka mahali mzunguko wa mwisho ulipoishia badala ya kuweka alama kwenye ilichosoma."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "TLS (port 993)"
-msgstr "Uwanja wa Ndege (993)"
+msgstr "TLS (mlango 993)"
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Used only when messages are moved. Created if missing."
-msgstr "Kutumiwa tu wakati ujumbe unahamishwa. Imeundwa ikiwa haipo."
+msgstr "Hutumika tu jumbe zinapohamishwa. Huundwa ikiwa haipo."
 
 #: src/postulo_imap/sync.py
-#, fuzzy
 msgid "Username"
 msgstr "Jina la mtumiaji"

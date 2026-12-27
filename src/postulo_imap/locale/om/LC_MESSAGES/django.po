@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-imap\n"
-"PO-Revision-Date: 2026-10-22 21:51+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-25 18:13+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Oromo <https://translate.tiagoagueda.com/projects/postulo/plugin-imap/om/>\n"
 "Language: om\n"
 "MIME-Version: 1.0\n"
@@ -15,247 +15,268 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d could not be matched to an application; attach it by hand."
 msgid_plural "%(count)d could not be matched to an application; attach them by hand."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ergaa %(count)d iyyannoo waliin walsimsiisuun hin danda’amne; harkaan itti qabsiisi."
+msgstr[1] "Ergaa %(count)d iyyannoo waliin walsimsiisuun hin danda’amne; harkaan itti qabsiisi."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "%(count)d message could not be read and was skipped."
 msgid_plural "%(count)d messages could not be read and were skipped."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ergaa %(count)d dubbisuun hin danda’amne; irra darbameera."
+msgstr[1] "Ergaa %(count)d dubbisuun hin danda’amne; irra darbameera."
 
 #: src/postulo_imap/sync.py
 msgid "A message with no subject"
-msgstr ""
+msgstr "Ergaa mata duree hin qabne"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "a rejection"
-msgstr ""
+msgstr "kufaa ta’uu"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "a reply to a message already matched"
-msgstr ""
+msgstr "deebii ergaa duraan walsimeef kenname"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "an acknowledgement"
-msgstr ""
+msgstr "mirkaneessa iyyannoon gahuu"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "An app password wherever the server offers one; Gmail requires it with two-factor authentication on. Stored encrypted."
-msgstr ""
+msgstr "Bakka sarvariin dhiyeessutti jecha darbii appii fayyadami; Gmail yeroo mirkaneessi tarkaanfii lamaa hojiirra jiru kana barbaada. Icciitessamee olkaa’ama."
 
 #: src/postulo_imap/classifying.py
 msgid "an assessment"
-msgstr ""
+msgstr "madaallii ykn qormaata"
 
 #: src/postulo_imap/classifying.py
 msgid "an invitation"
-msgstr ""
+msgstr "afeerraa"
 
 #: src/postulo_imap/classifying.py
 msgid "an offer"
-msgstr ""
+msgstr "dhiyeessii hojii"
 
 #: src/postulo_imap/mailbox.py
 msgid "Could not reach the server. Check the address, the port and the security."
-msgstr ""
+msgstr "Sarvarii qunnamuun hin danda’amne. Teessoo, poortii fi nageenya sakatta’i."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Flag it with %(keyword)s"
-msgstr ""
+msgstr "Mallattoo %(keyword)s itti godhi"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Flagging is invisible in most clients and keeps each pass short. Leaving the mailbox untouched means a pass reads only the messages that arrived since the last one; nothing is suggested twice either way."
-msgstr ""
+msgstr "Mallattoo itti gochuun appiiwwan imeelii baay’ee keessatti hin mul’atu, dubbisa hundas ni gabaabsa. Saanduqa imeelii akka jirutti dhiisuun, dubbisni tokko ergaawwan erga dubbisa dhumaatii as dhufan qofa dubbisa jechuudha; karaa lamaaniinuu wanti al lama yaada ta’ee dhiyaatu hin jiru."
 
 #: src/postulo_imap/sync.py
 msgid "Folder to read"
-msgstr ""
+msgstr "Ukaankaa dubbifamu"
 
 #: src/postulo_imap/sync.py
 msgid "For example imap.example.org."
-msgstr ""
+msgstr "Fakkeenyaaf imap.example.org."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "From"
-msgstr ""
+msgstr "Kan irraa dhufe"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Give a number of days between 1 and %(max)d."
-msgstr ""
+msgstr "Lakkoofsa guyyaa 1 hanga %(max)d gidduu jiru galchi."
 
 #: src/postulo_imap/sync.py
 msgid "Give a port between 1 and 65535, or leave it empty."
-msgstr ""
+msgstr "Poortii 1 hanga 65535 gidduu jiru galchi, ykn duwwaa dhiisi."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "How many days of mail a pass considers."
-msgstr ""
+msgstr "Dubbisni tokko imeelii guyyaa meeqaa akka ilaalu."
 
 #: src/postulo_imap/sync.py
 msgid "Leave the mailbox untouched"
-msgstr ""
+msgstr "Saanduqa imeelii akka jirutti dhiisi"
 
 #: src/postulo_imap/sync.py
 msgid "Left empty: 993 with TLS, 143 with STARTTLS."
-msgstr ""
+msgstr "Yoo duwwaa dhiifame: TLS waliin 993, STARTTLS waliin 143."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Look back"
-msgstr ""
+msgstr "Hanga yoomiitti duubatti ilaalamu"
 
 #: src/postulo_imap/sync.py
 msgid "Mailbox (IMAP)"
-msgstr ""
+msgstr "Saanduqa imeelii (IMAP)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Matched by"
-msgstr ""
+msgstr "Karaa ittiin walsime"
 
 #: src/postulo_imap/sync.py
 msgid "Move it to a subfolder"
-msgstr ""
+msgstr "Gara ukaankaa keessootti siqsi"
 
 #: src/postulo_imap/sync.py
 msgid "Name a subfolder other than the folder being read."
-msgstr ""
+msgstr "Ukaankaa keessoo ukaankaa dubbifamaa jiru irraa adda ta’e galchi."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name the folder to read. Postulo never reads the inbox."
-msgstr ""
+msgstr "Maqaa ukaankaa dubbifamuu galchi. Postulon saanduqa ergaa galanii gonkumaa hin dubbisu."
 
 #: src/postulo_imap/sync.py
 msgid "Name the subfolder to move messages to."
-msgstr ""
+msgstr "Maqaa ukaankaa keessoo ergaawwan itti siqfaman galchi."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "nothing yet"
-msgstr ""
+msgstr "hanga ammaatti homaa"
 
 #: src/postulo_imap/sync.py
 msgid "Once read"
-msgstr ""
+msgstr "Erga dubbifamee booda"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "One folder, never the inbox. Make a rule on your mail server that files recruiter mail here; Postulo reads nothing else. Every message it reads is flagged or moved afterwards, whether or not it was recognised."
-msgstr ""
+msgstr "Ukaankaa tokko, gonkumaa saanduqa ergaa galanii miti. Sarvarii imeelii kee irratti seera imeelii qacartootaa as galchu uumi; Postulon wanta biraa hin dubbisu. Ergaan inni dubbisu hundi, beekamus beekamuu baatus, booda mallattoon itti godhama ykn ni siqfama."
 
 #: src/postulo_imap/sync.py
 msgid "Password or app password"
-msgstr ""
+msgstr "Jecha darbii ykn jecha darbii appii"
 
 #: src/postulo_imap/sync.py
 msgid "Port"
-msgstr ""
+msgstr "Poortii"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Postulo never reads the inbox. Name the folder your mail rule files jobs mail into."
-msgstr ""
+msgstr "Postulon saanduqa ergaa galanii gonkumaa hin dubbisu. Maqaa ukaankaa seerri imeelii kee imeelii hojii itti galchu galchi."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Recognised"
-msgstr ""
+msgstr "Kan beekame"
 
 #: src/postulo_imap/sync.py
 msgid "Security"
-msgstr ""
+msgstr "Nageenya"
 
 #: src/postulo_imap/sync.py
 msgid "Server"
-msgstr ""
+msgstr "Sarvarii"
 
 #: src/postulo_imap/mailbox.py
 msgid "Sign-in refused. Check the username and the password."
-msgstr ""
+msgstr "Seensi didame. Maqaa fayyadamaa fi jecha darbii sakatta’i."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in, but there is no folder called “%(folder)s”."
-msgstr ""
+msgstr "Seenameera, garuu ukaankaan “%(folder)s” jedhamu hin jiru."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Signed in, but this server cannot move messages. Choose to flag them instead."
-msgstr ""
+msgstr "Seenameera, garuu sarvariin kun ergaawwan siqsuu hin danda’u. Bakka isaa mallattoo itti gochuu fili."
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in. %(count)d message in “%(folder)s” is waiting to be read."
 msgid_plural "Signed in. %(count)d messages in “%(folder)s” are waiting to be read."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Seenameera. Ergaan %(count)d “%(folder)s” keessatti dubbifamuu eegaa jira."
+msgstr[1] "Seenameera. Ergaawwan %(count)d “%(folder)s” keessatti dubbifamuu eegaa jiru."
 
 #: src/postulo_imap/sync.py
 msgid "STARTTLS (port 143)"
-msgstr ""
+msgstr "STARTTLS (poortii 143)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Subfolder"
-msgstr ""
+msgstr "Ukaankaa keessoo"
 
 #: src/postulo_imap/matching.py
 msgid "the address of a contact"
-msgstr ""
+msgstr "teessoo nama quunnamtii"
 
 #: src/postulo_imap/matching.py
 msgid "the company’s name in the message"
-msgstr ""
+msgstr "maqaa dhaabbataa ergaa keessa jiru"
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The folder “%(folder)s” could not be opened."
-msgstr ""
+msgstr "Ukaankaa “%(folder)s” banuun hin danda’amne."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused the search."
-msgstr ""
+msgstr "Saanduqni imeelii barbaacha dideera."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused to hand over the messages."
-msgstr ""
+msgstr "Saanduqni imeelii ergaawwan kennuu dideera."
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused to look for the folder."
-msgstr ""
+msgstr "Saanduqni imeelii ukaankaa barbaaduu dideera."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read but could not be flagged; the next pass will read them again."
-msgstr ""
+msgstr "Ergaawwan dubbifamaniiru, garuu mallattoo itti gochuun hin danda’amne; dubbisni itti aanu irra deebi’ee isaan dubbisa."
 
 #: src/postulo_imap/mailbox.py
-#, python-format
+#, fuzzy, python-format
 msgid "The messages were read but could not be moved to “%(folder)s”; the next pass will read them again."
-msgstr ""
+msgstr "Ergaawwan dubbifamaniiru, garuu gara “%(folder)s” siqsuun hin danda’amne; dubbisni itti aanu irra deebi’ee isaan dubbisa."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read, but this server cannot move them; the next pass will read them again."
-msgstr ""
+msgstr "Ergaawwan dubbifamaniiru, garuu sarvariin kun isaan siqsuu hin danda’u; dubbisni itti aanu irra deebi’ee isaan dubbisa."
 
 #: src/postulo_imap/matching.py
 msgid "the role’s title in the message"
-msgstr ""
+msgstr "maqaa hojii ergaa keessa jiru"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "the sender’s web domain"
-msgstr ""
+msgstr "domeenii marsariitii nama ergee"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "This folder does not keep flags of its own, so Postulo remembers where the last pass stopped instead of flagging what it read."
-msgstr ""
+msgstr "Ukaankaan kun mallattoolee mataa isaa hin kuusu; kanaaf Postulon waan dubbise irratti mallattoo godhuu mannaa bakka dubbisni dhumaa itti dhaabate yaadata."
 
 #: src/postulo_imap/sync.py
 msgid "TLS (port 993)"
-msgstr ""
+msgstr "TLS (poortii 993)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Used only when messages are moved. Created if missing."
-msgstr ""
+msgstr "Yeroo ergaawwan siqfaman qofa fayyadama. Yoo hin jirre ni uumama."
 
 #: src/postulo_imap/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Maqaa fayyadamaa"

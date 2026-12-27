@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-imap\n"
-"PO-Revision-Date: 2026-10-22 21:51+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-26 11:03+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Bambara <https://translate.tiagoagueda.com/projects/postulo/plugin-imap/bm/>\n"
 "Language: bm\n"
 "MIME-Version: 1.0\n"
@@ -15,244 +15,277 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d could not be matched to an application; attach it by hand."
 msgid_plural "%(count)d could not be matched to an application; attach them by hand."
-msgstr[0] ""
+msgstr[0] "Mesazi %(count)d ma se ka bɛn kandidatiri si ma; i yɛrɛ k'a fara kandidatiri dɔ kan."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "%(count)d message could not be read and was skipped."
 msgid_plural "%(count)d messages could not be read and were skipped."
-msgstr[0] ""
+msgstr[0] "Mesazi %(count)d ma se ka kalan, Postulo tɛmɛna a kan."
 
 #: src/postulo_imap/sync.py
 msgid "A message with no subject"
-msgstr ""
+msgstr "Mesazi min barokun tɛ yen"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "a rejection"
-msgstr ""
+msgstr "banni"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "a reply to a message already matched"
-msgstr ""
+msgstr "mesazi dɔ jaabi, min tun bɛnna kandidatiri dɔ ma ka ban"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "an acknowledgement"
-msgstr ""
+msgstr "sɔrɔli sɛmɛntiyali"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "An app password wherever the server offers one; Gmail requires it with two-factor authentication on. Stored encrypted."
-msgstr ""
+msgstr "Porogaramu gundodaɲɛ, yɔrɔ o yɔrɔ sɛriwɛri b'o di; Gmail b'a wajibiya ni otantifikasiyɔn etapi fila la mɛnɛnen don. A bɛ mara sifirazelen na."
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "an assessment"
-msgstr ""
+msgstr "kɔrɔbɔli"
 
 #: src/postulo_imap/classifying.py
 msgid "an invitation"
-msgstr ""
+msgstr "weleli"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "an offer"
-msgstr ""
+msgstr "baara dili"
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "Could not reach the server. Check the address, the port and the security."
-msgstr ""
+msgstr "Sɛriwɛri ma se ka sɔrɔ. Adɛrɛsi, pɔri ani lakana sɛgɛsɛgɛ."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Flag it with %(keyword)s"
-msgstr ""
+msgstr "A taamasiyɛn ni %(keyword)s ye"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Flagging is invisible in most clients and keeps each pass short. Leaving the mailbox untouched means a pass reads only the messages that arrived since the last one; nothing is suggested twice either way."
-msgstr ""
+msgstr "Taamasiyɛnni tɛ ye imɛli porogaramu fanba la, a bɛ kalanni kelen-kelen bɛɛ surunya. Ni foyi ma yɛlɛma imɛli kɛsu kɔnɔ, kalanni bɛ mesaziw dɔrɔn de kalan minnu nana kabini kalanni laban; u fila bɛɛ la, foyi hakilina tɛ di siɲɛ fila."
 
 #: src/postulo_imap/sync.py
 msgid "Folder to read"
-msgstr ""
+msgstr "Dosiye min ka kan ka kalan"
 
 #: src/postulo_imap/sync.py
 msgid "For example imap.example.org."
-msgstr ""
+msgstr "Misali la imap.example.org."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "From"
-msgstr ""
+msgstr "Cibaga"
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Give a number of days between 1 and %(max)d."
-msgstr ""
+msgstr "Tile hakɛ dɔ di, k'a ta 1 la ka se %(max)d ma."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Give a port between 1 and 65535, or leave it empty."
-msgstr ""
+msgstr "Pɔri dɔ di, k'a ta 1 la ka se 65535 ma, walima a to lankolon."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "How many days of mail a pass considers."
-msgstr ""
+msgstr "Kalanni kelen bɛ tile joli imɛliw lajɛ."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Leave the mailbox untouched"
-msgstr ""
+msgstr "Kana foyi yɛlɛma imɛli kɛsu kɔnɔ"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Left empty: 993 with TLS, 143 with STARTTLS."
-msgstr ""
+msgstr "N'a tora lankolon: 993 ni TLS ye, 143 ni STARTTLS ye."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Look back"
-msgstr ""
+msgstr "Ka segin kɔ fo waati jumɛn"
 
 #: src/postulo_imap/sync.py
 msgid "Mailbox (IMAP)"
-msgstr ""
+msgstr "Imɛli kɛsu (IMAP)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Matched by"
-msgstr ""
+msgstr "A dɔnna min fɛ"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Move it to a subfolder"
-msgstr ""
+msgstr "A bila dosiyeden dɔ kɔnɔ"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name a subfolder other than the folder being read."
-msgstr ""
+msgstr "Dosiyeden wɛrɛ tɔgɔ fɔ, min tɛ dosiye kalanta ye."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name the folder to read. Postulo never reads the inbox."
-msgstr ""
+msgstr "Dosiye min ka kan ka kalan, o tɔgɔ fɔ. Postulo tɛ sɔrɔlen kɛsu kalan abada."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Name the subfolder to move messages to."
-msgstr ""
+msgstr "Mesaziw ka kan ka bila dosiyeden min kɔnɔ, o tɔgɔ fɔ."
 
 #: src/postulo_imap/sync.py
 msgid "nothing yet"
-msgstr ""
+msgstr "foyi tɛ yen fɔlɔ"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Once read"
-msgstr ""
+msgstr "Ni a kalanna"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "One folder, never the inbox. Make a rule on your mail server that files recruiter mail here; Postulo reads nothing else. Every message it reads is flagged or moved afterwards, whether or not it was recognised."
-msgstr ""
+msgstr "Dosiye kelen, a tɛ kɛ sɔrɔlen kɛsu ye abada. Sariya dɔ dilan i ka imɛli sɛriwɛri kan, min bɛ baarakɛla ɲininaw ka imɛliw bila yan; Postulo tɛ foyi wɛrɛ kalan. A bɛ mesazi o mesazi kalan, o bɛ taamasiyɛn walima a yɔrɔ bɛ yɛlɛma o kɔfɛ, a dɔnna wo, a ma dɔn wo."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Password or app password"
-msgstr ""
+msgstr "Gundodaɲɛ walima porogaramu gundodaɲɛ"
 
 #: src/postulo_imap/sync.py
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Postulo never reads the inbox. Name the folder your mail rule files jobs mail into."
-msgstr ""
+msgstr "Postulo tɛ sɔrɔlen kɛsu kalan abada. I ka imɛli sariya bɛ baara imɛliw bila dosiye min kɔnɔ, o tɔgɔ fɔ."
 
 #: src/postulo_imap/sync.py
 msgid "Recognised"
-msgstr ""
+msgstr "A dɔnna"
 
 #: src/postulo_imap/sync.py
 msgid "Security"
-msgstr ""
+msgstr "Lakana"
 
 #: src/postulo_imap/sync.py
 msgid "Server"
-msgstr ""
+msgstr "Sɛriwɛri"
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "Sign-in refused. Check the username and the password."
-msgstr ""
+msgstr "Donni ma sɔn. Labaarabaga tɔgɔ ni gundodaɲɛ sɛgɛsɛgɛ."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Signed in, but there is no folder called “%(folder)s”."
-msgstr ""
+msgstr "Donni kɛra, nka dosiye si tɛ yen min tɔgɔ ye “%(folder)s” ye."
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Signed in, but this server cannot move messages. Choose to flag them instead."
-msgstr ""
+msgstr "Donni kɛra, nka sɛriwɛri in tɛ se ka mesaziw yɔrɔ yɛlɛma. A sugandi u ka taamasiyɛn o nɔ na."
 
 #: src/postulo_imap/sync.py
-#, python-format
+#, fuzzy, python-format
 msgid "Signed in. %(count)d message in “%(folder)s” is waiting to be read."
 msgid_plural "Signed in. %(count)d messages in “%(folder)s” are waiting to be read."
-msgstr[0] ""
+msgstr[0] "Donni kɛra. Mesazi %(count)d bɛ “%(folder)s” kɔnɔ, a bɛ kalanni kɔnɔ."
 
 #: src/postulo_imap/sync.py
 msgid "STARTTLS (port 143)"
-msgstr ""
+msgstr "STARTTLS (port 143)"
 
 #: src/postulo_imap/sync.py
 msgid "Subfolder"
-msgstr ""
+msgstr "Dosiyeden"
 
 #: src/postulo_imap/matching.py
 msgid "the address of a contact"
-msgstr ""
+msgstr "kɔntaki dɔ ka adɛrɛsi"
 
 #: src/postulo_imap/matching.py
 msgid "the company’s name in the message"
-msgstr ""
+msgstr "sosiyete tɔgɔ mesazi kɔnɔ"
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The folder “%(folder)s” could not be opened."
-msgstr ""
+msgstr "Dosiye “%(folder)s” ma se ka dayɛlɛ."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused the search."
-msgstr ""
+msgstr "Imɛli kɛsu banna ɲinini na."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused to hand over the messages."
-msgstr ""
+msgstr "Imɛli kɛsu banna mesaziw dili la."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The mailbox refused to look for the folder."
-msgstr ""
+msgstr "Imɛli kɛsu banna dosiye ɲinini na."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read but could not be flagged; the next pass will read them again."
-msgstr ""
+msgstr "Mesaziw kalanna, nka u ma se ka taamasiyɛn; kalanni nata bɛna u kalan kokura."
 
 #: src/postulo_imap/mailbox.py
-#, python-format
+#, fuzzy, python-format
 msgid "The messages were read but could not be moved to “%(folder)s”; the next pass will read them again."
-msgstr ""
+msgstr "Mesaziw kalanna, nka u ma se ka bila “%(folder)s” kɔnɔ; kalanni nata bɛna u kalan kokura."
 
 #: src/postulo_imap/mailbox.py
+#, fuzzy
 msgid "The messages were read, but this server cannot move them; the next pass will read them again."
-msgstr ""
+msgstr "Mesaziw kalanna, nka sɛriwɛri in tɛ se k'u yɔrɔ yɛlɛma; kalanni nata bɛna u kalan kokura."
 
 #: src/postulo_imap/matching.py
 msgid "the role’s title in the message"
-msgstr ""
+msgstr "jɔyɔrɔ tɔgɔ mesazi kɔnɔ"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "the sender’s web domain"
-msgstr ""
+msgstr "cibaga ka web domɛni"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "This folder does not keep flags of its own, so Postulo remembers where the last pass stopped instead of flagging what it read."
-msgstr ""
+msgstr "Dosiye in tɛ a yɛrɛ ka taamasiyɛnw mara, o la Postulo b'a hakili to kalanni laban jɔyɔrɔ la, sanni a ka kalannenw taamasiyɛn."
 
 #: src/postulo_imap/sync.py
 msgid "TLS (port 993)"
-msgstr ""
+msgstr "TLS (port 993)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Used only when messages are moved. Created if missing."
-msgstr ""
+msgstr "Baara bɛ kɛ n'a ye dɔrɔn ni mesaziw yɔrɔ bɛ yɛlɛma. N'a tɛ yen, a bɛ dilan."
 
 #: src/postulo_imap/sync.py
 msgid "Username"
-msgstr ""
+msgstr "Labaarabaga tɔgɔ"

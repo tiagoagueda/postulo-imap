@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-imap\n"
-"PO-Revision-Date: 2026-10-22 21:52+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-25 18:54+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Tigrinya <https://translate.tiagoagueda.com/projects/postulo/plugin-imap/ti/>\n"
 "Language: ti\n"
 "MIME-Version: 1.0\n"
@@ -18,244 +18,255 @@ msgstr ""
 #, python-format
 msgid "%(count)d could not be matched to an application; attach it by hand."
 msgid_plural "%(count)d could not be matched to an application; attach them by hand."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d ምስ ዋላ ሓደ መመልከቲ ክዛመድ ኣይተኻእለን፤ ብኢድኩም ኣተሓሕዙዎ።"
+msgstr[1] "%(count)d ምስ ዋላ ሓደ መመልከቲ ክዛመዱ ኣይተኻእለን፤ ብኢድኩም ኣተሓሕዙዎም።"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "%(count)d message could not be read and was skipped."
 msgid_plural "%(count)d messages could not be read and were skipped."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d መልእኽቲ ክንበብ ስለ ዘይተኻእለ ተሰጊሩ።"
+msgstr[1] "%(count)d መልእኽትታት ክንበቡ ስለ ዘይተኻእለ ተሰጊሮም።"
 
 #: src/postulo_imap/sync.py
 msgid "A message with no subject"
-msgstr ""
+msgstr "ጉዳይ ዘይብሉ መልእኽቲ"
 
 #: src/postulo_imap/classifying.py
 msgid "a rejection"
-msgstr ""
+msgstr "ምንጻግ"
 
 #: src/postulo_imap/matching.py
 msgid "a reply to a message already matched"
-msgstr ""
+msgstr "ንድሮ ዝተዛመደ መልእኽቲ ዝተዋህበ መልሲ"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "an acknowledgement"
-msgstr ""
+msgstr "መረጋገጺ ምብጻሕ"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "An app password wherever the server offers one; Gmail requires it with two-factor authentication on. Stored encrypted."
-msgstr ""
+msgstr "እቲ ሰርቨር ዝህቦ እንተ ኾይኑ መሕለፊ ቃል መተግበሪ ተጠቐሙ፤ Gmail ናይ ክልተ ደረጃ መረጋገጺ ምስ ዝውላዕ ይሓትቶ። ተመስጢሩ ይዕቀብ።"
 
 #: src/postulo_imap/classifying.py
 msgid "an assessment"
-msgstr ""
+msgstr "ገምጋም"
 
 #: src/postulo_imap/classifying.py
 msgid "an invitation"
-msgstr ""
+msgstr "ዕድመ"
 
 #: src/postulo_imap/classifying.py
+#, fuzzy
 msgid "an offer"
-msgstr ""
+msgstr "ወፈያ ስራሕ"
 
 #: src/postulo_imap/mailbox.py
 msgid "Could not reach the server. Check the address, the port and the security."
-msgstr ""
+msgstr "ናብቲ ሰርቨር ምብጻሕ ኣይተኻእለን። ነቲ ኣድራሻ፣ ነቲ ፖርትን ነቲ ድሕንነትን ፈትሹ።"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Flag it with %(keyword)s"
-msgstr ""
+msgstr "ብ%(keyword)s ምልክት ግበሩሉ"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Flagging is invisible in most clients and keeps each pass short. Leaving the mailbox untouched means a pass reads only the messages that arrived since the last one; nothing is suggested twice either way."
-msgstr ""
+msgstr "ምልክት ምግባር ኣብ መብዛሕትኦም መተግበሪታት ኢመይል ኣይርአን እዩ፣ ነፍሲ ወከፍ ዙር ድማ ሓጺር ይገብሮ። ነቲ ሳንዱቕ ፖስታ ከም ዘለዎ ምግዳፍ ማለት፣ ሓደ ዙር ነቶም ድሕሪ ዝሓለፈ ዙር ዝመጹ መልእኽትታት ጥራይ የንብብ ማለት እዩ፤ ብኽልቲኡ መንገዲ ዋላ ሓንቲ ክልተ ግዜ ኣይሕበርን እዩ።"
 
 #: src/postulo_imap/sync.py
 msgid "Folder to read"
-msgstr ""
+msgstr "ዝንበብ ፎልደር"
 
 #: src/postulo_imap/sync.py
 msgid "For example imap.example.org."
-msgstr ""
+msgstr "ንኣብነት imap.example.org።"
 
 #: src/postulo_imap/sync.py
 msgid "From"
-msgstr ""
+msgstr "ካብ"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Give a number of days between 1 and %(max)d."
-msgstr ""
+msgstr "ካብ 1 ክሳብ %(max)d ዝኾነ ቁጽሪ መዓልታት ኣእትዉ።"
 
 #: src/postulo_imap/sync.py
 msgid "Give a port between 1 and 65535, or leave it empty."
-msgstr ""
+msgstr "ካብ 1 ክሳብ 65535 ዝኾነ ፖርት ኣእትዉ፣ ወይ ባዶ ግደፉዎ።"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "How many days of mail a pass considers."
-msgstr ""
+msgstr "ሓደ ዙር ናይ ክንደይ መዓልታት ኢመይል ከም ዝርኢ።"
 
 #: src/postulo_imap/sync.py
 msgid "Leave the mailbox untouched"
-msgstr ""
+msgstr "ነቲ ሳንዱቕ ፖስታ ከም ዘለዎ ግደፉዎ"
 
 #: src/postulo_imap/sync.py
 msgid "Left empty: 993 with TLS, 143 with STARTTLS."
-msgstr ""
+msgstr "ባዶ እንተ ተገዲፉ: 993 ምስ TLS፣ 143 ምስ STARTTLS።"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Look back"
-msgstr ""
+msgstr "ንድሕሪት ዝረአ ግዜ"
 
 #: src/postulo_imap/sync.py
 msgid "Mailbox (IMAP)"
-msgstr ""
+msgstr "ሳንዱቕ ፖስታ (IMAP)"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Matched by"
-msgstr ""
+msgstr "ዝተዛመደሉ መንገዲ"
 
 #: src/postulo_imap/sync.py
 msgid "Move it to a subfolder"
-msgstr ""
+msgstr "ናብ ንኡስ ፎልደር ኣግዕዙዎ"
 
 #: src/postulo_imap/sync.py
 msgid "Name a subfolder other than the folder being read."
-msgstr ""
+msgstr "ካብቲ ዝንበብ ዘሎ ፎልደር ዝተፈልየ ንኡስ ፎልደር ኣእትዉ።"
 
 #: src/postulo_imap/sync.py
 msgid "Name the folder to read. Postulo never reads the inbox."
-msgstr ""
+msgstr "ስም ናይቲ ዝንበብ ፎልደር ኣእትዉ። Postulo ንኢንቦክስ ፈጺሙ ኣየንብቦን እዩ።"
 
 #: src/postulo_imap/sync.py
 msgid "Name the subfolder to move messages to."
-msgstr ""
+msgstr "ስም ናይቲ መልእኽትታት ዝግዕዙሉ ንኡስ ፎልደር ኣእትዉ።"
 
 #: src/postulo_imap/sync.py
 msgid "nothing yet"
-msgstr ""
+msgstr "ክሳብ ሕጂ ዋላ ሓንቲ የለን"
 
 #: src/postulo_imap/sync.py
 msgid "Once read"
-msgstr ""
+msgstr "ድሕሪ ምንባቡ"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "One folder, never the inbox. Make a rule on your mail server that files recruiter mail here; Postulo reads nothing else. Every message it reads is flagged or moved afterwards, whether or not it was recognised."
-msgstr ""
+msgstr "ሓደ ፎልደር፣ ፈጺሙ ኢንቦክስ ኣይኮነን። ኣብ ሰርቨር ኢመይልኩም ናይ መልመልቲ ኢመይላት ናብዚ ዘእቱ ሕጊ ግበሩ፤ Postulo ካልእ ዋላ ሓንቲ ኣየንብብን እዩ። ዘንበቦ ነፍሲ ወከፍ መልእኽቲ፣ ይለለ ኣይለለ፣ ድሕሪኡ ምልክት ይግበረሉ ወይ ይግዕዝ።"
 
 #: src/postulo_imap/sync.py
 msgid "Password or app password"
-msgstr ""
+msgstr "መሕለፊ ቃል ወይ መሕለፊ ቃል መተግበሪ"
 
 #: src/postulo_imap/sync.py
 msgid "Port"
-msgstr ""
+msgstr "ፖርት"
 
 #: src/postulo_imap/sync.py
 msgid "Postulo never reads the inbox. Name the folder your mail rule files jobs mail into."
-msgstr ""
+msgstr "Postulo ንኢንቦክስ ፈጺሙ ኣየንብቦን እዩ። ሕጊ ኢመይልኩም ናይ ስራሕ ኢመይላት ዘእትወሉ ፎልደር ስሙ ኣእትዉ።"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "Recognised"
-msgstr ""
+msgstr "ዝተፈልጠ"
 
 #: src/postulo_imap/sync.py
 msgid "Security"
-msgstr ""
+msgstr "ድሕንነት"
 
 #: src/postulo_imap/sync.py
 msgid "Server"
-msgstr ""
+msgstr "ሰርቨር"
 
 #: src/postulo_imap/mailbox.py
 msgid "Sign-in refused. Check the username and the password."
-msgstr ""
+msgstr "መእተዊ ተነጺጉ። ነቲ ስም ተጠቃሚን ነቲ መሕለፊ ቃልን ፈትሹ።"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in, but there is no folder called “%(folder)s”."
-msgstr ""
+msgstr "ኣቲኹም ኣለኹም፣ ግን “%(folder)s” ዝበሃል ፎልደር የለን።"
 
 #: src/postulo_imap/sync.py
 msgid "Signed in, but this server cannot move messages. Choose to flag them instead."
-msgstr ""
+msgstr "ኣቲኹም ኣለኹም፣ ግን እዚ ሰርቨር መልእኽትታት ከግዕዝ ኣይክእልን እዩ። ኣብ ክንድኡ ምልክት ክግበረሎም ምረጹ።"
 
 #: src/postulo_imap/sync.py
 #, python-format
 msgid "Signed in. %(count)d message in “%(folder)s” is waiting to be read."
 msgid_plural "Signed in. %(count)d messages in “%(folder)s” are waiting to be read."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ኣቲኹም ኣለኹም። ኣብ “%(folder)s” %(count)d መልእኽቲ ክንበብ ይጽበ ኣሎ።"
+msgstr[1] "ኣቲኹም ኣለኹም። ኣብ “%(folder)s” %(count)d መልእኽትታት ክንበቡ ይጽበዩ ኣለዉ።"
 
 #: src/postulo_imap/sync.py
 msgid "STARTTLS (port 143)"
-msgstr ""
+msgstr "STARTTLS (ፖርት 143)"
 
 #: src/postulo_imap/sync.py
 msgid "Subfolder"
-msgstr ""
+msgstr "ንኡስ ፎልደር"
 
 #: src/postulo_imap/matching.py
 msgid "the address of a contact"
-msgstr ""
+msgstr "ኣድራሻ ናይ ሓደ ሰብ ርክብ"
 
 #: src/postulo_imap/matching.py
 msgid "the company’s name in the message"
-msgstr ""
+msgstr "ኣብቲ መልእኽቲ ዘሎ ስም ናይቲ ኩባንያ"
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The folder “%(folder)s” could not be opened."
-msgstr ""
+msgstr "ፎልደር “%(folder)s” ክኽፈት ኣይተኻእለን።"
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused the search."
-msgstr ""
+msgstr "እቲ ሳንዱቕ ፖስታ ነቲ ምድላይ ነጺጉዎ።"
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused to hand over the messages."
-msgstr ""
+msgstr "እቲ ሳንዱቕ ፖስታ ነቶም መልእኽትታት ምሃብ ኣብዩ።"
 
 #: src/postulo_imap/mailbox.py
 msgid "The mailbox refused to look for the folder."
-msgstr ""
+msgstr "እቲ ሳንዱቕ ፖስታ ነቲ ፎልደር ምድላይ ኣብዩ።"
 
 #: src/postulo_imap/mailbox.py
 msgid "The messages were read but could not be flagged; the next pass will read them again."
-msgstr ""
+msgstr "እቶም መልእኽትታት ተነቢቦም፣ ግን ምልክት ክግበረሎም ኣይተኻእለን፤ ዝቕጽል ዙር መሊሱ ከንብቦም እዩ።"
 
 #: src/postulo_imap/mailbox.py
 #, python-format
 msgid "The messages were read but could not be moved to “%(folder)s”; the next pass will read them again."
-msgstr ""
+msgstr "እቶም መልእኽትታት ተነቢቦም፣ ግን ናብ “%(folder)s” ክግዕዙ ኣይተኻእለን፤ ዝቕጽል ዙር መሊሱ ከንብቦም እዩ።"
 
 #: src/postulo_imap/mailbox.py
 msgid "The messages were read, but this server cannot move them; the next pass will read them again."
-msgstr ""
+msgstr "እቶም መልእኽትታት ተነቢቦም፣ ግን እዚ ሰርቨር ከግዕዞም ኣይክእልን እዩ፤ ዝቕጽል ዙር መሊሱ ከንብቦም እዩ።"
 
 #: src/postulo_imap/matching.py
 msgid "the role’s title in the message"
-msgstr ""
+msgstr "ኣብቲ መልእኽቲ ዘሎ መጸውዒ ናይቲ መዝነት"
 
 #: src/postulo_imap/matching.py
+#, fuzzy
 msgid "the sender’s web domain"
-msgstr ""
+msgstr "ዶመይን መርበብ ናይቲ ለኣኺ"
 
 #: src/postulo_imap/sync.py
+#, fuzzy
 msgid "This folder does not keep flags of its own, so Postulo remembers where the last pass stopped instead of flagging what it read."
-msgstr ""
+msgstr "እዚ ፎልደር ናይ ገዛእ ርእሱ ምልክታት ኣየቐምጥን እዩ፣ ስለዚ Postulo ኣብ ዘንበቦ ምልክት ኣብ ክንዲ ዝገብር፣ እቲ ዝሓለፈ ዙር ኣበይ ደው ከም ዝበለ ይዝክር።"
 
 #: src/postulo_imap/sync.py
 msgid "TLS (port 993)"
-msgstr ""
+msgstr "TLS (ፖርት 993)"
 
 #: src/postulo_imap/sync.py
 msgid "Used only when messages are moved. Created if missing."
-msgstr ""
+msgstr "መልእኽትታት ምስ ዝግዕዙ ጥራይ ኣብ ጥቕሚ ይውዕል። እንተ ዘይሃልዩ ይፍጠር።"
 
 #: src/postulo_imap/sync.py
 msgid "Username"
-msgstr ""
+msgstr "ስም ተጠቃሚ"
